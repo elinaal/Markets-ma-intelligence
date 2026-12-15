@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>M&amp;A Intelligence — 2026-12-13</title>
+<title>M&amp;A Intelligence — 2026-12-15</title>
 <style>
 *,*::before,*::after{{box-sizing:border-box;margin:0;padding:0}}
 :root{{--navy:#0F172A;--ink:#1E293B;--muted:#64748B;--line:#E2E8F0;--bg:#F1F5F9;--white:#fff;--radius:12px}}
@@ -99,420 +99,258 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <div class="hdr-sub">US · GB · CN &nbsp;·&nbsp; Google · Reuters · BBC · Baidu · Sina · Caixin</div></div>
   </div>
   <div class="hdr-right">
-    <span class="hdr-time">13 Dec 2026, 22:41 UTC</span>
+    <span class="hdr-time">15 Dec 2026, 03:19 UTC</span>
     <button class="save-btn" onclick="saveReport()">&#8595; Save Report</button>
   </div>
 </header>
-<div class="kpi-strip"><button class="kpi" style="--kc:#7C3AED;--kb:#F5F3FF" data-lbl="M&amp;A" onclick="kpiClick('M&amp;A',this)"><span class="kpi-ico">🤝</span><span class="kpi-num" data-target="70">0</span><span class="kpi-lbl">M&amp;A</span><span class="kpi-bar-fill" style="width:39%"></span></button><button class="kpi" style="--kc:#059669;--kb:#ECFDF5" data-lbl="IPO" onclick="kpiClick('IPO',this)"><span class="kpi-ico">🚀</span><span class="kpi-num" data-target="32">0</span><span class="kpi-lbl">IPO</span><span class="kpi-bar-fill" style="width:18%"></span></button><button class="kpi" style="--kc:#0891B2;--kb:#E0F2FE" data-lbl="Earnings" onclick="kpiClick('Earnings',this)"><span class="kpi-ico">📊</span><span class="kpi-num" data-target="17">0</span><span class="kpi-lbl">Earnings</span><span class="kpi-bar-fill" style="width:10%"></span></button><button class="kpi" style="--kc:#DC2626;--kb:#FEF2F2" data-lbl="Regulatory" onclick="kpiClick('Regulatory',this)"><span class="kpi-ico">⚖️</span><span class="kpi-num" data-target="2">0</span><span class="kpi-lbl">Regulatory</span><span class="kpi-bar-fill" style="width:1%"></span></button><button class="kpi" style="--kc:#64748B;--kb:#F8FAFC" data-lbl="Company News" onclick="kpiClick('Company News',this)"><span class="kpi-ico">📰</span><span class="kpi-num" data-target="57">0</span><span class="kpi-lbl">Company News</span><span class="kpi-bar-fill" style="width:32%"></span></button></div>
+<div class="kpi-strip"><button class="kpi" style="--kc:#7C3AED;--kb:#F5F3FF" data-lbl="M&amp;A" onclick="kpiClick('M&amp;A',this)"><span class="kpi-ico">🤝</span><span class="kpi-num" data-target="71">0</span><span class="kpi-lbl">M&amp;A</span><span class="kpi-bar-fill" style="width:40%"></span></button><button class="kpi" style="--kc:#059669;--kb:#ECFDF5" data-lbl="IPO" onclick="kpiClick('IPO',this)"><span class="kpi-ico">🚀</span><span class="kpi-num" data-target="35">0</span><span class="kpi-lbl">IPO</span><span class="kpi-bar-fill" style="width:20%"></span></button><button class="kpi" style="--kc:#0891B2;--kb:#E0F2FE" data-lbl="Earnings" onclick="kpiClick('Earnings',this)"><span class="kpi-ico">📊</span><span class="kpi-num" data-target="16">0</span><span class="kpi-lbl">Earnings</span><span class="kpi-bar-fill" style="width:9%"></span></button><button class="kpi" style="--kc:#DC2626;--kb:#FEF2F2" data-lbl="Regulatory" onclick="kpiClick('Regulatory',this)"><span class="kpi-ico">⚖️</span><span class="kpi-num" data-target="1">0</span><span class="kpi-lbl">Regulatory</span><span class="kpi-bar-fill" style="width:1%"></span></button><button class="kpi" style="--kc:#64748B;--kb:#F8FAFC" data-lbl="Company News" onclick="kpiClick('Company News',this)"><span class="kpi-ico">📰</span><span class="kpi-num" data-target="55">0</span><span class="kpi-lbl">Company News</span><span class="kpi-bar-fill" style="width:31%"></span></button></div>
 <div class="ctrl">
   <div class="search-box">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
     <input type="text" placeholder="Search by company, keyword or deal size…" oninput="doSearch(this.value)"/>
   </div>
-  <div class="mkt-pills"><span class="mkt-pill" style="--mc:#1D4ED8">🇺🇸 United States <b>48</b></span><span class="mkt-pill" style="--mc:#B91C1C">🇬🇧 Great Britain <b>60</b></span><span class="mkt-pill" style="--mc:#B45309">🇨🇳 China <b>70</b></span></div>
+  <div class="mkt-pills"><span class="mkt-pill" style="--mc:#1D4ED8">🇺🇸 United States <b>48</b></span><span class="mkt-pill" style="--mc:#B91C1C">🇬🇧 Great Britain <b>59</b></span><span class="mkt-pill" style="--mc:#B45309">🇨🇳 China <b>71</b></span></div>
   <span class="total-tag">178 articles today</span>
 </div>
-<nav class="tabs"><button class="tab active" onclick="showTab('us',this)">🇺🇸 United States <span class="tab-cnt">48</span></button><button class="tab " onclick="showTab('gb',this)">🇬🇧 Great Britain <span class="tab-cnt">60</span></button><button class="tab " onclick="showTab('cn',this)">🇨🇳 China <span class="tab-cnt">70</span></button></nav>
+<nav class="tabs"><button class="tab active" onclick="showTab('us',this)">🇺🇸 United States <span class="tab-cnt">48</span></button><button class="tab " onclick="showTab('gb',this)">🇬🇧 Great Britain <span class="tab-cnt">59</span></button><button class="tab " onclick="showTab('cn',this)">🇨🇳 China <span class="tab-cnt">71</span></button></nav>
 <main class="main"><div id="panel-us" class="panel" style="display:block">
   <div class="panel-hdr" style="--mc:#1D4ED8">
     <div class="panel-hdr-left">
       <span class="panel-flag">🇺🇸</span>
       <div><div class="panel-name">United States</div><div class="panel-count">48 articles today</div></div>
     </div>
-    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','us')">All <span>48</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','us')">Company News <span>16</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','us')">M&amp;A <span>14</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','us')">Earnings <span>9</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','us')">IPO <span>9</span></button></div>
+    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','us')">All <span>48</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','us')">M&amp;A <span>19</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','us')">Earnings <span>9</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','us')">Company News <span>9</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','us')">IPO <span>11</span></button></div>
   </div>
-  <div class="grid" id="grid-us"><div class="card" data-activity="Company News" data-text="astrazeneca nears rhythm deal that could top $10.5 billion astrazeneca astrazeneca nears rhythm deal that could top $10.5 billion&amp;nbsp;&amp;nbsp;wsj">
+  <div class="grid" id="grid-us"><div class="card" data-activity="M&amp;A" data-text="exclusive: nscale explored ionic digital merger in recent days as financial pressures mounted, sources say exclusive nscale exclusive: nscale explored ionic digital merger in recent days as financial pressures mounted, sources say&amp;nbsp;&amp;nbsp;reuters">
   <div class="card-side">
-    <div class="lw" title="Astrazeneca"><img src="https://logo.clearbit.com/astrazeneca.com" alt="Astrazeneca" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#7C3AED;display:none">A</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">13 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzJQQnhZSV85YTFiQlhiNS1WeW1kSzVBZ0dyUS13R0l6T0VQNnZJVElKQlR1ZEkxTG95cC1tWEUtVkx4elBtTm01RlpRYU1maEZaaExoX3NjQTA4ODJNSWNTV2VnTTE4emJWWG1RNDdpeTBUMTRGVnpXM0tQaVBQRlhiOFVudGgxNGVqMGpLX2FiTTYzSmdRMmY0RkZHY09FakE?oc=5" target="_blank" rel="noopener">AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$10.5 Billion</div><p class="card-sum">AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion&amp;nbsp;&amp;nbsp;WSJ</p>
-    <div class="card-foot">
-      <span class="co-tag">Astrazeneca</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="cpi | nexstar’s $6.2 billion tegna deal remains frozen after court ruling cpi nexstar cpi | nexstar’s $6.2 billion tegna deal remains frozen after court ruling&amp;nbsp;&amp;nbsp;pymnts.com">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="CPI Nexstar">CN</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">13 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2xhRUJRdmpwdk1SSnZraVJQWVMxSElld0t1UEpjb2hfVUZCa2FNUy1jS3ZJQ0hSX0s3bmd5dFBfZ0RWQU12Y1FUcTREYXJNZkRqWFNBdDlkM2hvdE40Wm4zZFZNVF9KMXhwUURCNmxaVjFtZEJNR2tmODJnOUg2RWN1MGRpbndyQUcyQ1ROUjBfcDlOVzFiSzF1TWVyRThE?oc=5" target="_blank" rel="noopener">CPI | Nexstar’s $6.2 Billion Tegna Deal Remains Frozen After Court Ruling</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$6.2 Billion</div><p class="card-sum">CPI | Nexstar’s $6.2 Billion Tegna Deal Remains Frozen After Court Ruling&amp;nbsp;&amp;nbsp;PYMNTS.com</p>
-    <div class="card-foot">
-      <span class="co-tag">CPI Nexstar</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="astrazeneca reportedly nears $10b deal for biotech with potential $4.3b blockbuster drug astrazeneca astrazeneca reportedly nears $10b deal for biotech with potential $4.3b blockbuster drug&amp;nbsp;&amp;nbsp;yahoo finance">
-  <div class="card-side">
-    <div class="lw" title="Astrazeneca"><img src="https://logo.clearbit.com/astrazeneca.com" alt="Astrazeneca" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#7C3AED;display:none">A</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">13 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1huclNLN3pJYm9XSjJNcDBobnpBQWt1ZHkwRzB6dVpjRVoydngyNkdWZjZmQ2pwNjhTQmZRbGV6cUpVUnlQZmRxZGJTcXpHYjVFbFhycFg3LTJuWE84SVZibmF4VmVibzExck9abndiTUl2ck5EWTFJaFBVSFVqTXBXYjJ3b2I2aW9YVnQ1c05JUV9PU2VmaGR4cFhIQ28?oc=5" target="_blank" rel="noopener">AstraZeneca Reportedly Nears $10B Deal For Biotech With Potential $4.3B Blockbuster Drug</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$10B</div><p class="card-sum">AstraZeneca Reportedly Nears $10B Deal For Biotech With Potential $4.3B Blockbuster Drug&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
-    <div class="card-foot">
-      <span class="co-tag">Astrazeneca</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="astrazeneca nears deal to buy obesity drugmaker rhythm for $10 billion, ft reports astrazeneca nears deal astrazeneca nears deal to buy obesity drugmaker rhythm for $10 billion, ft reports&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw" title="AstraZeneca nears deal"><img src="https://logo.clearbit.com/astrazeneca.com" alt="AstraZeneca nears deal" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">13 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxOaGpTaDZNRXFhZmhoSmJxWkxZMngtSHM3a3UtR19XQkZmNGZ6dENRV0ZLVF9WdnhkODRVaWhUZlBwLUpIdWVUMExWcHJzVV9jMk0zTXNoYVBMdlJjUHp6SGo4VU81NGpaZmpNQXlKVW5NWnhndHJqZFFfWXFnc0lvc1VtbHhDVGpQYjFEVk1EOXNMQ2ZqaHdtUGZuQ0FrdjJmZ3ZfTVk3dXpPMUVCSDRXbjh5YVFjLVBCbENRb212TGdScnVNLWVON2ptSG8?oc=5" target="_blank" rel="noopener">AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$10 billion</div><p class="card-sum">AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports&amp;nbsp;&amp;nbsp;Reuters</p>
-    <div class="card-foot">
-      <span class="co-tag">AstraZeneca nears deal</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="verizon ceo dan schulman puts $8 billion toward bringing together home internet and wireless verizon verizon ceo dan schulman puts $8 billion toward bringing together home internet and wireless&amp;nbsp;&amp;nbsp;observer">
-  <div class="card-side">
-    <div class="lw" title="Verizon"><img src="https://logo.clearbit.com/verizon.com" alt="Verizon" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#0891B2;display:none">V</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">12 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOekFEWnNFeTVZSFYxWGJZVHFrbFhhbkdxLUFhbGRHTTNESXBjcHpqZldvYXVESVh1ZjJHN01zMjBjNGdsRjc5VzdVREFYT2dUQklFX0N1QV9aVTUwWXJfQzdtTGdTdzZXTDF6OVpoMldfaGY5LXNhS2pPV1pZRHdxRzBfVjd3Wjlyb0VYUlpGSEdqX25acXJnSmNOdklrc0FFWFB2RmhTaUpQbUtBZWhFR192aDVoWUE0ZW93MGFB?oc=5" target="_blank" rel="noopener">Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$8 Billion</div><p class="card-sum">Verizon CEO Dan Schulman Puts $8 Billion Toward Bringing Together Home Internet and Wireless&amp;nbsp;&amp;nbsp;Observer</p>
-    <div class="card-foot">
-      <span class="co-tag">Verizon</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="private equity ghouls? not us, says melrose suitor private not private equity ghouls? not us, says melrose suitor&amp;nbsp;&amp;nbsp;the times">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#D97706" title="Private Not">PN</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">12 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPd3F1UXgtSF9mcU52MnlyQVRRYklCNlcwQkJRaldfdEQ2bkJOeG9aLWY0VWUxLXpvRXhJVjJkT3ZNU09CbnFQeDJaeEF0ME5oek0yZjFybGZaUzc1WEhhVVFuY0ktRHNkYjdKd29YRmgyN2RIOVFheHVPZXJOOVp5WGVEc0pCMDQ3dUJJZGhLVEVzTVRkWGprYnRpSER0eTZQWHo4Vkd3?oc=5" target="_blank" rel="noopener">Private equity ghouls? Not us, says Melrose suitor</a>
-    <p class="card-sum">Private equity ghouls? Not us, says Melrose suitor&amp;nbsp;&amp;nbsp;The Times</p>
-    <div class="card-foot">
-      <span class="co-tag">Private Not</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="vanda pharmaceuticals: a hostile bid, an fda setback, and a frustrated market arm vanda pharmaceuticals: a hostile bid, an fda setback, and a frustrated market&amp;nbsp;&amp;nbsp;seeking alpha">
-  <div class="card-side">
-    <div class="lw" title="Arm"><img src="https://logo.clearbit.com/arm.com" alt="Arm" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="EXCLUSIVE Nscale">EN</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">12 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXE5ZGcyemREWWtqSUNpWUJ3S212WktfX190YnBoSzFsTjc5cDJJNm94VFQtOHZWT1dsX3d3M2hsQmdaMnBsZWpoQ0xjcHdQUEU0Z1k2Ylg2VGhFX3hJc3hiNS1mVXFtUXd6aFhFZ2dzR1VTNS16cTBQaTZDTlFfRTZaazFDaW9WYkFpai1aVVBqLW1UaDQwSDVscE9pU0Rla0xoNVlPNzFYNm9XcmRUSHJnMlJzZw?oc=5" target="_blank" rel="noopener">Vanda Pharmaceuticals: A Hostile Bid, An FDA Setback, And A Frustrated Market</a>
-    <p class="card-sum">Vanda Pharmaceuticals: A Hostile Bid, An FDA Setback, And A Frustrated Market&amp;nbsp;&amp;nbsp;Seeking Alpha</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5" target="_blank" rel="noopener">EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say</a>
+    <p class="card-sum">EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say&amp;nbsp;&amp;nbsp;Reuters</p>
     <div class="card-foot">
-      <span class="co-tag">Arm</span>
+      <span class="co-tag">EXCLUSIVE Nscale</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="dan ives says gamestop&#x27;s 600 million-share offering could bring ebay to the negotiating table dan ives dan ives says gamestop&#x27;s 600 million-share offering could bring ebay to the negotiating table&amp;nbsp;&amp;nbsp;yahoo finance">
+<div class="card" data-activity="M&amp;A" data-text="trump media shareholders approve merger with cash-strapped nuclear fusion company trump media shareholders approve trump media shareholders approve merger with cash-strapped nuclear fusion company&amp;nbsp;&amp;nbsp;cnbc">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="Dan Ives">DI</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTljRlVrR3UzQldONmhCdVZnRm5mOUdEbEpBNkpIV2RBenBoY0RDY01ZelN4V1hOMTNCUzVDa2xqREVRZWdDSFU0S3daNnMyaGlGeHk0RG5NSVlOTjI4N1dGc3B3dGZud2Jxd2xRenRVaEZEVUxDNnI4Z0VieWYwdTVuMUYtX1JlNzYwNkNWeVRFUFFhNUJN?oc=5" target="_blank" rel="noopener">Dan Ives Says GameStop&#x27;s 600 Million-Share Offering Could Bring eBay to the Negotiating Table</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>600 Million</div><p class="card-sum">Dan Ives Says GameStop&#x27;s 600 Million-Share Offering Could Bring eBay to the Negotiating Table&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
-    <div class="card-foot">
-      <span class="co-tag">Dan Ives</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="from fiber to nursing beds, five companies sign deals worth billions in three days from fiber from fiber to nursing beds, five companies sign deals worth billions in three days&amp;nbsp;&amp;nbsp;morningstar">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#D97706" title="From Fiber">FF</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQTZYaG9sMUx1eDZaYnR4V21WNWFYZGJUcGdDV2c5Y1ZyMjRjV0pWaTRRYW5ZekZ0TWxDNjdEeTQySXRnOUFjRnlZXzB1LVJkYUNWMTFGWk5MUlRiSUFLR01LQVRVQUtqNm92bkdoVzd0Q0EwMU1mMzhFYllBYXpEX0tZZjBkVGtONXI3QXk5RVhQaG04ZTZfUHI5dWM4cUJjN1hRVzZINFA4N1BGLWNMRUxwcldueV9OVHFBVFZxaEJMZUMtOE1WWFJsOVJ3QlZiSlNyeXYwY29kZw?oc=5" target="_blank" rel="noopener">From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days</a>
-    <p class="card-sum">From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days&amp;nbsp;&amp;nbsp;Morningstar</p>
-    <div class="card-foot">
-      <span class="co-tag">From Fiber</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="inside america’s third-biggest private company’s largest acquisition ever inside america inside america’s third-biggest private company’s largest acquisition ever&amp;nbsp;&amp;nbsp;forbes">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="Inside America">IA</div></div>
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Trump Media shareholders approve">TM</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">11 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ3NRVTNrRHp0S0ZlM19ZTkZaWGV0UWVKZFQ3Zjh0SXVuNjBFLUJkS1NabEF4d1ZwSUdxRlhzT3NMQVBIdm1iTWJwemUwSnVfYWhkc3ptS1lhaERseEhrNGtYUTRNTE5XUHBoY0pwTXFEYWZ1QVUwbjA5VlZVQUdTcFEzNl90dGNZSTcyV0c3bmhBRUl5SUk4czdjYTdPVEtVOExqMmZTWWJLRDRYN3hvTmZFWm1hM2d1bjE4aEo0MTg5STNCSGlxcQ?oc=5" target="_blank" rel="noopener">Inside America’s Third-Biggest Private Company’s Largest Acquisition Ever</a>
-    <p class="card-sum">Inside America’s Third-Biggest Private Company’s Largest Acquisition Ever&amp;nbsp;&amp;nbsp;Forbes</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPX2JfN04xZjlJQ1hDZHVhVVNoZnhBc01ZcDF4Ukg0OUdadXhvMTVzMU5ZWGZsOVRsUk1pT3YzQzJvTERINDhrZzVGdy1ISWwyMDh3TnBIMVNJX0F5bTRHUVE0bm1iZ3h6Q1pVWkdTZzRQbFRfZnBRVXIxZWo3Y0tHWU1FbHd6OTJraGFHYk15WVfSAZYBQVVfeXFMUGdTVkxEYXFITGpYb3JnWGRLUWN0TWEwTnFVRGRkamg1Sl9QTVFjajFhekVvY2JoSWtOTGNlOXpaMy1PV1NFYkRHdFJuTmpldGRqMDJaUm5abi1nVGhxcy1INy0ycmZZSDdMSU1uOEVneThHVS1EenN6QmdKNXBZaWl2WEVlSGFqR0pRWG1vUUlFSGJMZHFB?oc=5" target="_blank" rel="noopener">Trump Media shareholders approve merger with cash-strapped nuclear fusion company</a>
+    <p class="card-sum">Trump Media shareholders approve merger with cash-strapped nuclear fusion company&amp;nbsp;&amp;nbsp;CNBC</p>
     <div class="card-foot">
-      <span class="co-tag">Inside America</span>
+      <span class="co-tag">Trump Media shareholders approve</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="vanda soars on news of takeover bid from bausch health vanda soars on news of vanda soars on news of takeover bid from bausch health&amp;nbsp;&amp;nbsp;the pharma letter">
+<div class="card" data-activity="M&amp;A" data-text="trump media shareholders approve merger with nuclear fusion company trump media shareholders approve trump media shareholders approve merger with nuclear fusion company&amp;nbsp;&amp;nbsp;the new york times">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Vanda soars on news of">V</div></div>
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Trump Media Shareholders Approve">TM</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">11 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFRMamR5dDYyMVJic3RfMzlOWEJyYnJiNmNBNDRRdldWc2ZDZ2ZiTllwNVRjMXB2S0phWDNZbllPNFI0cG9VVTNjNzA1N2p3bXU5MjN5dmtwbDV5TkVoSnhMSk5jNUZZeG83eHJaOXN2R1d2aVIyczM0X2ZtdU0tdFE1QVpIVGhFb081QWhFRmczZ3VIZ0NLel8xTVpJX1E?oc=5" target="_blank" rel="noopener">Vanda soars on news of takeover bid from Bausch Health</a>
-    <p class="card-sum">Vanda soars on news of takeover bid from Bausch Health&amp;nbsp;&amp;nbsp;The Pharma Letter</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5" target="_blank" rel="noopener">Trump Media Shareholders Approve Merger With Nuclear Fusion Company</a>
+    <p class="card-sum">Trump Media Shareholders Approve Merger With Nuclear Fusion Company&amp;nbsp;&amp;nbsp;The New York Times</p>
     <div class="card-foot">
-      <span class="co-tag">Vanda soars on news of</span>
+      <span class="co-tag">Trump Media Shareholders Approve</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="verizon confirms billion-dollar takeover of another competitor verizon confirms billion-dollar verizon confirms billion-dollar takeover of another competitor&amp;nbsp;&amp;nbsp;thestreet">
+<div class="card" data-activity="Earnings" data-text="stock market today, dec. 14: oracle&#x27;s ai revenue surges 146%, but massive spending raises questions oracle stock market today, dec. 14: oracle&#x27;s ai revenue surges 146%, but massive spending raises questions&amp;nbsp;&amp;nbsp;yahoo finance">
   <div class="card-side">
-    <div class="lw" title="Verizon confirms billion-dollar"><img src="https://logo.clearbit.com/verizon.com" alt="Verizon confirms billion-dollar" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#059669;display:none">V</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOb01xeEdnMzc1a3hDRklpdUVhbUtqelE5TElhdHRSSE1wNmFlR3hOdnhmUkxCOEh5M29Ub3BxdzdnY0JlaHVfOXJfeFcxRDExazhwUXZnUFpaNDFsTi1MT1FTc0swZTlwUlNjMWxMay1ldUFmcDBLMWthblRPTEhweC1yT0hxZw?oc=5" target="_blank" rel="noopener">Verizon confirms billion-dollar takeover of another competitor</a>
-    <p class="card-sum">Verizon confirms billion-dollar takeover of another competitor&amp;nbsp;&amp;nbsp;TheStreet</p>
-    <div class="card-foot">
-      <span class="co-tag">Verizon confirms billion-dollar</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Earnings" data-text="spacex boosted revenue but isn&#x27;t profitable, first-ever earnings report shows - abc news spacex boosted spacex boosted revenue but isn&#x27;t profitable, first-ever earnings report shows&amp;nbsp;&amp;nbsp;abc news - breaking news, latest news and videos">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#D97706" title="SpaceX boosted">S</div></div>
+    <div class="lw" title="Oracle"><img src="https://logo.clearbit.com/oracle.com" alt="Oracle" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#9333EA;display:none">O</div></div>
     <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
-      <span class="card-date">11 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGl3bVhNVVpvSnhTTzFheWFsSkJqWkJsVEgtMUlBZjBJWkk2X19OS2JEY0tKdDFfMjRpUS14cDhCTG5nQVlIc09UMXlneXNka2tKcGUxbmxBdU90b3Nsc2ZmdExmbjN1aTFnYkVDMy1lOTFmWk9iQ1VnaGZCYXp0ajNPX0FjWGhoWkhhVmNGcTY0NmtUXzZEVzVyTkQ3UzjSAaQBQVVfeXFMTUI4dXF2UzNpRThfT00wMW04Vm5IZFlLeUlMdlU2WUtnWWllSG5neTM3SnhTRVFLSGttOW9pQ1NmSm1VRVpXNzlFLW5XSE9ySEl3alBUZGxQTzNPUldHY0hNczJ4Z2JfbnAwVV9EdzVnYlNBLVhQNHU3ako2WmowWTZDUUQ4VFM4OUh3V2lqdlRUcHRlX0h5bThPUGhzdlA5d0NGMmY?oc=5" target="_blank" rel="noopener">SpaceX boosted revenue but isn&#x27;t profitable, first-ever earnings report shows - ABC News</a>
-    <p class="card-sum">SpaceX boosted revenue but isn&#x27;t profitable, first-ever earnings report shows&amp;nbsp;&amp;nbsp;ABC News - Breaking News, Latest News and Videos</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQamdTSDFrWUNEcmJfR3lrSGItY29OSXpseUlwUDM4ZDBOdlZSbjBzUVB0Z1pucEJYd1hsSXJvV2J4RmxsOElRTWhoaUZ5UmgycEZrRzF4d0llYkFZcnpHODdpTG0zTS13b3lNdmY0YW1RaHZXRXJxZU05Z05SeWVMWW80RFNzSFlmRHpIQmppSk1aWTR4?oc=5" target="_blank" rel="noopener">Stock Market Today, Dec. 14: Oracle&#x27;s AI Revenue Surges 146%, but Massive Spending Raises Questions</a>
+    <p class="card-sum">Stock Market Today, Dec. 14: Oracle&#x27;s AI Revenue Surges 146%, but Massive Spending Raises Questions&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
     <div class="card-foot">
-      <span class="co-tag">SpaceX boosted</span>
+      <span class="co-tag">Oracle</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="new york law firm cahill to merge with hogan lovells cadwalader new york new york law firm cahill to merge with hogan lovells cadwalader&amp;nbsp;&amp;nbsp;reuters">
+<div class="card" data-activity="M&amp;A" data-text="trump media shareholders greenlight proposed merger with nuclear fusion firm tae nuclear fusion firm tae trump media shareholders greenlight proposed merger with nuclear fusion firm tae&amp;nbsp;&amp;nbsp;yahoo finance">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="New York">NY</div></div>
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="nuclear fusion firm TAE">T</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5" target="_blank" rel="noopener">Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE</a>
+    <p class="card-sum">Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
+    <div class="card-foot">
+      <span class="co-tag">nuclear fusion firm TAE</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="goldman sachs sets record with $134 million deal fee goldman sachs goldman sachs sets record with $134 million deal fee&amp;nbsp;&amp;nbsp;wsj">
+  <div class="card-side">
+    <div class="lw" title="Goldman Sachs"><img src="https://logo.clearbit.com/goldmansachs.com" alt="Goldman Sachs" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#D97706;display:none">GS</div></div>
     <span class="act-dot" style="background:#64748B" title="Company News"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">10 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5" target="_blank" rel="noopener">New York law firm Cahill to merge with Hogan Lovells Cadwalader</a>
-    <p class="card-sum">New York law firm Cahill to merge with Hogan Lovells Cadwalader&amp;nbsp;&amp;nbsp;Reuters</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5URlQzYW83MUY3M3hndzdEckNMa01Pb2p1bFhnME9fN3BfZUJiWXNySVBNa2dmdDBKT3JNZ0hrMS1fRFhsN0RZNFJBTDlPMjVLN0V1TDFoVk5PWVJVWFp1WUlDNkJCaktUNE9nckFIZDdyTjVlYlVZQnlDSnNqQQ?oc=5" target="_blank" rel="noopener">Goldman Sachs Sets Record With $134 Million Deal Fee</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$134 Million</div><p class="card-sum">Goldman Sachs Sets Record With $134 Million Deal Fee&amp;nbsp;&amp;nbsp;WSJ</p>
     <div class="card-foot">
-      <span class="co-tag">New York</span>
+      <span class="co-tag">Goldman Sachs</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="vanda rejects hostile bausch health bid and adopts poison pill vanda rejects vanda rejects hostile bausch health bid and adopts poison pill&amp;nbsp;&amp;nbsp;bloomberg">
+<div class="card" data-activity="Company News" data-text="hogan lovells pursues $4.5 billion legal powerhouse with cahill deal hogan lovells hogan lovells pursues $4.5 billion legal powerhouse with cahill deal&amp;nbsp;&amp;nbsp;pymnts.com">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="Vanda Rejects">VR</div></div>
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Hogan Lovells">HL</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOamN6bEVGU05vT2tNNy00UTluU1phM3FQNzhJVEZtbFpsUDhWUXZwMl9aVW1mcnktV0F2V21jeDJyQzhuZjI0MFhJcVgxQ3gxSVU0bS0waV9uUk5BelJFUGpzSnQzXzB3NnA3SHBuSVFtU0pTZWJBMXBCY0h0dHY0Z0h0dVhGbnhlYU5rdjZ0Q2dxZE5TTGxvcGV1YWJfdG82bDNF?oc=5" target="_blank" rel="noopener">Hogan Lovells Pursues $4.5 Billion Legal Powerhouse With Cahill Deal</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$4.5 Billion</div><p class="card-sum">Hogan Lovells Pursues $4.5 Billion Legal Powerhouse With Cahill Deal&amp;nbsp;&amp;nbsp;PYMNTS.com</p>
+    <div class="card-foot">
+      <span class="co-tag">Hogan Lovells</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="coalition launches save giant eagle campaign to block kroger merger coalition launches coalition launches save giant eagle campaign to block kroger merger&amp;nbsp;&amp;nbsp;progressive grocer">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#0891B2" title="Coalition Launches">CL</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5" target="_blank" rel="noopener">Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill</a>
-    <p class="card-sum">Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill&amp;nbsp;&amp;nbsp;Bloomberg</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2RjWHotOTIwdW50SEZWX3cyT1N1LTdzcFVGSEJwY0FVamRzMHItWUV1NkowRmNnaERYWTdsWkgtdjFfTFNORy1uXzBucmxtZWFsbVVZT1J3eDVJRGdzUXhfVHU1aU56ZlZOOWNacDBOcGRVV29jUlBoSjBHOFVneDdiR1FISUtZc3p3U3JKaWNSSTBEUllDRmN3?oc=5" target="_blank" rel="noopener">Coalition Launches Save Giant Eagle Campaign to Block Kroger Merger</a>
+    <p class="card-sum">Coalition Launches Save Giant Eagle Campaign to Block Kroger Merger&amp;nbsp;&amp;nbsp;Progressive Grocer</p>
     <div class="card-foot">
-      <span class="co-tag">Vanda Rejects</span>
+      <span class="co-tag">Coalition Launches</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="year in review: fertitta entertainment&#x27;s multibillion-dollar caesars acquisition was a deal of the week year review year in review: fertitta entertainment&#x27;s multibillion-dollar caesars acquisition was a deal of the week&amp;nbsp;&amp;nbsp;the business journals">
+<div class="card" data-activity="M&amp;A" data-text="trump media holders ok nuclear fusion merger worth far less than promised trump media trump media holders ok nuclear fusion merger worth far less than promised&amp;nbsp;&amp;nbsp;barron&#x27;s">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DC2626" title="Year Review">YR</div></div>
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="Trump Media">TM</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
+      <span class="card-date">14 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3gxYTVXLUg2cXlZSHNEbWt2T2dKbkJ1S3R4WGNnRHh6ZVlIRExYeTJnQjFFcGJtMDFUUEp3YTdHM3NUZVRwQ2ZKdkstZ1Y2UmdDQi1jX2RNQXE1akVVdE9xM2ExMjl2MzZUT3BlV3RRalZ4ZjhiMUk0VENQd2ZXdHdBODZvbDVyblBQbk1QS2FrYm5YOEozdWlMQjgzYlNlYlVIczNPR18?oc=5" target="_blank" rel="noopener">Year in Review: Fertitta Entertainment&#x27;s multibillion-dollar Caesars acquisition was a Deal of the Week</a>
-    <p class="card-sum">Year in Review: Fertitta Entertainment&#x27;s multibillion-dollar Caesars acquisition was a Deal of the Week&amp;nbsp;&amp;nbsp;The Business Journals</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOb1NjMmFfMi1RN1dBSEt2WkNuUUlxYzl4LXpRZ2pBMWF0SWpIRFRCM2owa3R1a2tLbHNkMk1vdEc5OEFQOXFPeDNNWjhna2F1RWRpQTVHS1hYXzRfOUZmSmxzdFJHX1VNMHdFZ3VkTG1ZODM4bjJaWjh3eWNvajNzbkJSVnF0dw?oc=5" target="_blank" rel="noopener">Trump Media Holders OK Nuclear Fusion Merger Worth Far Less Than Promised</a>
+    <p class="card-sum">Trump Media Holders OK Nuclear Fusion Merger Worth Far Less Than Promised&amp;nbsp;&amp;nbsp;Barron&#x27;s</p>
     <div class="card-foot">
-      <span class="co-tag">Year Review</span>
+      <span class="co-tag">Trump Media</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="vanda pharmaceuticals rejects bausch’s buyout deal ahead of fda decision on skin disease drug arm vanda pharmaceuticals rejects bausch’s buyout deal ahead of fda decision on skin disease drug&amp;nbsp;&amp;nbsp;yahoo finance">
+<div class="card" data-activity="Company News" data-text="baker hughes to sell subsea &amp; surface pressure systems business to houston co. in $3.5b deal baker hughes baker hughes to sell subsea &amp; surface pressure systems business to houston co. in $3.5b deal&amp;nbsp;&amp;nbsp;the business journals">
   <div class="card-side">
-    <div class="lw" title="Arm"><img src="https://logo.clearbit.com/arm.com" alt="Arm" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Baker Hughes">BH</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcldsNUk4OGJ3cXBzOFlsejZnTXZHNENfOW94UEpRa2wtRDdMaDE3TzR6Wko3ZGYyYk53VGNJR1lOY2tVbGNVTks1NHF5RE1IbUR4Z3locVJDcklpeDlrczR5akF3aXdsU1Jfb1ZYdmRxUVNjLV8tejNPSHUwcjVOZ0ozalMzSzBFMG5ORFRqWExlVlQ2MVNSelJlcUJDb1BGa3hlTHRNcjdWM0E?oc=5" target="_blank" rel="noopener">Baker Hughes to sell Subsea &amp; Surface Pressure Systems business to Houston co. in $3.5B deal</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$3.5B</div><p class="card-sum">Baker Hughes to sell Subsea &amp; Surface Pressure Systems business to Houston co. in $3.5B deal&amp;nbsp;&amp;nbsp;The Business Journals</p>
+    <div class="card-foot">
+      <span class="co-tag">Baker Hughes</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="astrazeneca nears $10.5 billion deal for obesity drugmaker rhythm, report says astrazeneca astrazeneca nears $10.5 billion deal for obesity drugmaker rhythm, report says&amp;nbsp;&amp;nbsp;bloomberg">
+  <div class="card-side">
+    <div class="lw" title="Astrazeneca"><img src="https://logo.clearbit.com/astrazeneca.com" alt="Astrazeneca" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#7C3AED;display:none">A</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQdFFFMUNoRlJ3YkoxRUQ3dlBCalNUcDZQdVhTbk4zU0E1RmZfWmdZb2ZYYTVLNndaZ1NNTlJoX0xWSXJpbm16OE1TQTJ3MkR3YjlEWm5aLWZmX25XbjA2RGJJbVdqQ084eHFjZ3BxbmVxckNlMVlQblJFVmFKSjNiTjVWNTkzd0E1aHR0dXA3VDBoa3hpRzhpUTI3bU9KaU1FcmxleEcyOXdfTjJUYnc?oc=5" target="_blank" rel="noopener">AstraZeneca Nears $10.5 Billion Deal for Obesity Drugmaker Rhythm, Report Says</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$10.5 Billion</div><p class="card-sum">AstraZeneca Nears $10.5 Billion Deal for Obesity Drugmaker Rhythm, Report Says&amp;nbsp;&amp;nbsp;Bloomberg</p>
+    <div class="card-foot">
+      <span class="co-tag">Astrazeneca</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="altria, japan tobacco plan joint takeover bid for uk&#x27;s imperial brands, nikkei asia reports altria japan altria, japan tobacco plan joint takeover bid for uk&#x27;s imperial brands, nikkei asia reports&amp;nbsp;&amp;nbsp;reuters">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#DB2777" title="Altria Japan">AJ</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
+      <span class="card-date">11 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1B2QWV2dVVYRG9QVG5SOUdjNzg3UkdaU1VZQlBaOWxVQW1xYS1CSldfbzU5eXNuWDFob1NTaUR3RHpydW0wNmNnY3JtU1RfM1F3WVBTcUtIVFhSQW5ZZ2h1TEdpcjUxdTlPQWw5a3BpMlkzZnRBSnlyNWZwYUkwcjBGSFZ2dDRBMmFHbzVPRmRfR3Q5V3Q3Q1AzWURBVms3eWFGbTBnbw?oc=5" target="_blank" rel="noopener">Vanda Pharmaceuticals Rejects Bausch’s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug</a>
-    <p class="card-sum">Vanda Pharmaceuticals Rejects Bausch’s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5" target="_blank" rel="noopener">Altria, Japan Tobacco plan joint takeover bid for UK&#x27;s Imperial Brands, Nikkei Asia reports</a>
+    <p class="card-sum">Altria, Japan Tobacco plan joint takeover bid for UK&#x27;s Imperial Brands, Nikkei Asia reports&amp;nbsp;&amp;nbsp;Reuters</p>
     <div class="card-foot">
-      <span class="co-tag">Arm</span>
+      <span class="co-tag">Altria Japan</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="vanda rebuffs bausch health’s $454 million buyout bid, adopts rights plan vanda rebuffs vanda rebuffs bausch health’s $454 million buyout bid, adopts rights plan&amp;nbsp;&amp;nbsp;wsj">
+<div class="card" data-activity="Earnings" data-text="stock market today, dec. 9: chewy stock surges 28% as earnings beat and $1.25 billion buyback ignite a rally stock market stock market today, dec. 9: chewy stock surges 28% as earnings beat and $1.25 billion buyback ignite a rally&amp;nbsp;&amp;nbsp;nasdaq">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="Vanda Rebuffs">VR</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="Stock Market">SM</div></div>
+    <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5" target="_blank" rel="noopener">Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$454 Million</div><p class="card-sum">Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan&amp;nbsp;&amp;nbsp;WSJ</p>
-    <div class="card-foot">
-      <span class="co-tag">Vanda Rebuffs</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="vanda pharmaceuticals rejects unsolicited acquisition proposal from bausch health arm vanda pharmaceuticals rejects unsolicited acquisition proposal from bausch health&amp;nbsp;&amp;nbsp;yahoo finance">
-  <div class="card-side">
-    <div class="lw" title="Arm"><img src="https://logo.clearbit.com/arm.com" alt="Arm" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPaFQwbWd4MGNZZGFadXNWeUg1czExYXBlcWRTQndsc3pVaWlRZjRCQ0JrTGc2UmFSbDYwUWlDYmRMb2FqRmphMFQ3aGtQV2E2RDA4anVUM3ZUc2JqNDhwUVRnTXJuNHZPblpxb3FhSEVCaU00cXZaNDFUS0JPaS1GMnVYRlZmWUc1aURVbXFNTElsVkhqYk5qNlN3Rzk4czdqYWg4N3NWVHZaV2sySElDOXpvbDQ?oc=5" target="_blank" rel="noopener">Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health</a>
-    <p class="card-sum">Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
-    <div class="card-foot">
-      <span class="co-tag">Arm</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="vanda pharmaceuticals stock jumps 40% on bausch health takeover approach arm vanda pharmaceuticals stock jumps 40% on bausch health takeover approach&amp;nbsp;&amp;nbsp;yahoo finance">
-  <div class="card-side">
-    <div class="lw" title="Arm"><img src="https://logo.clearbit.com/arm.com" alt="Arm" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNQXFLM2VLV0h1NFF1b1BNd2FzM3lyUVNpQTNlMlZZQ3lGVzh0cDF2M3JTRWlpbXppaXdUcWU0OW00UklGTkpPNVdQVmM3X05kYVB5YlY4VDI3LUp4d25WdndpTWMtXzgtVzBWRzRuOHNvOEZxWFJXU1IyNDJnbUQzWG1RTUJKV3ZHZFlrMVZtUHBDNXFNR0MtZzkzbVcxRE51Zjkw?oc=5" target="_blank" rel="noopener">Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach</a>
-    <p class="card-sum">Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
-    <div class="card-foot">
-      <span class="co-tag">Arm</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="burtech acquisition corp. ii (nasdaq: brkh) and lia invest, llc (to be renamed power upp holdings, llc) announce a definitive merger agreement to create power upp inc. burtech burtech acquisition corp. ii (nasdaq: brkh) and lia invest, llc (to be renamed power upp holdings, llc) announce a definitive merger agreement to create power upp inc.&amp;nbsp;&amp;nbsp;business wire">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#0891B2" title="Burtech">B</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">10 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMivgJBVV95cUxPUEUyTGc0dHQzLWhacmMzdlFld3BEXzZpbUNYY0ZMNENFRVBQaDJicmF2SjRyUnVYLU52OERpcjkzV2hvUTBLeXo4aGxDT3RyckZOYkp4cjN4ejcta1B0ZEEtSThVRVhiejg4STgyX1MwV2JCVGtIOTZqOEJjN0JIQ0tqaU9XazhjRUVwV2ZzUTlJVlkwXzNOWXlwWFlkSXpBU1JRUXJRWllYeE90dXNSaXJpYnEzU2Y1NkN0d0twSmlzYlEzT08tQWkxVDFfeEFMb1otUHNQcXV3YXpqRm1BQ1pPRmh3dnpuaHN2UDlieUFuVldrMFFieGxMTkdpQ0RPWS0xejFteWJUd2ZOcnVsN09STGhvNkQ4RjNoandMYXFYN2pSbDFvVnpjM3VNczJjajYxU0U5S2RkRmZHZUE?oc=5" target="_blank" rel="noopener">Burtech Acquisition Corp. II (Nasdaq: BRKH) and Lia Invest, LLC (To Be Renamed Power Upp Holdings, LLC) Announce a Definitive Merger Agreement to Create Power Upp Inc.</a>
-    <p class="card-sum">Burtech Acquisition Corp. II (Nasdaq: BRKH) and Lia Invest, LLC (To Be Renamed Power Upp Holdings, LLC) Announce a Definitive Merger Agreement to Create Power Upp Inc.&amp;nbsp;&amp;nbsp;Business Wire</p>
-    <div class="card-foot">
-      <span class="co-tag">Burtech</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="gkn aerospace owner melrose open to $11 billion buyout by advent, bain consortium gkn aerospace gkn aerospace owner melrose open to $11 billion buyout by advent, bain consortium&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DC2626" title="GKN Aerospace">GA</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
       <span class="card-date">09 Dec 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5" target="_blank" rel="noopener">GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$11 billion</div><p class="card-sum">GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium&amp;nbsp;&amp;nbsp;Reuters</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNQTF3UVFPMU9MZmFIVTd3YkFGY09HVE9MLUlfWFBGbTZ5bkhvMkZZc0xPNldBUWlXM0F5a1R3V0dlQUotOG40WkJYMm55MW5ISm4tMktkM0pxRXgwcDhlbFoyMTdLR2czdmZmcGhqMFVRZDRiaGtUVVZwTTJON2cybElVZ2tqbnVrclhxUC1RVzhEU0FrTS1SSTJBNjlJTWlSYzltSC1pcTctOFEzeUNIRHduNGRaVlk?oc=5" target="_blank" rel="noopener">Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$1.25 Billion</div><p class="card-sum">Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally&amp;nbsp;&amp;nbsp;Nasdaq</p>
     <div class="card-foot">
-      <span class="co-tag">GKN Aerospace</span>
+      <span class="co-tag">Stock Market</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
@@ -553,20 +391,38 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="deals tracker: boston scientific to sell embolization coil assets deals boston deals tracker: boston scientific to sell embolization coil assets&amp;nbsp;&amp;nbsp;modern healthcare">
+<div class="card" data-activity="M&amp;A" data-text="us marlboro maker altria explores imperial cash bid, possible carve-up us marlboro us marlboro maker altria explores imperial cash bid, possible carve-up&amp;nbsp;&amp;nbsp;reuters">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="Deals Boston">DB</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="US Marlboro">UM</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
   </div>
   <div class="card-body">
     <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">07 Dec 2026</span>
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">26 Nov 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5" target="_blank" rel="noopener">Deals tracker: Boston Scientific to sell embolization coil assets</a>
-    <p class="card-sum">Deals tracker: Boston Scientific to sell embolization coil assets&amp;nbsp;&amp;nbsp;Modern Healthcare</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjc1S044enVDVHpleXVSM2YwME5kOGM4azBiSF9QNVc1Q2MyYmNRVFNJZ1p1dFVSOXdKTGxqYi1pU1dhdzcycGQ0dm5pN1NaRmZUendRME9GRVFfNHluZ0pUZkpsc0xLX1pNb1ZFdEk0TU8yTjZxbklUbC04ZkNJbWt6V21qUEowclUwME5KY1ZfUlVXaUlPQm9faDZPVzB4clJfZkFLekxaQVNWaldMT0ZwSFl3LVYwblRiaXYzNEt3dzBMck1WUkp1QQ?oc=5" target="_blank" rel="noopener">US Marlboro maker Altria explores Imperial cash bid, possible carve-up</a>
+    <p class="card-sum">US Marlboro maker Altria explores Imperial cash bid, possible carve-up&amp;nbsp;&amp;nbsp;Reuters</p>
     <div class="card-foot">
-      <span class="co-tag">Deals Boston</span>
+      <span class="co-tag">US Marlboro</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="marlboro maker altria considering takeover bid for imperial brands marlboro maker altria considering marlboro maker altria considering takeover bid for imperial brands&amp;nbsp;&amp;nbsp;the guardian">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="Marlboro maker Altria considering">MA</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">26 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzN2RmljbnFOMlZWbTYtc2U5MlhJMU0yS3hSTUN4QXQxNmpIUHJfQ09uTDd1NEwyUUgyX0NBUlhXTTdkUkd3RWh5SWg1VGdFUFBvdl9iaXlab1dFbmRnanpzM3lYN3VlMjRrbEJpNUtwRlQyNnFfNEVzYmt4VG1VVDF2SWxQY1FBT2FGQ1gxc1hpbC1jT0U1SVdNeXhTenlrZ1QxTTNweGZEb3JQUUI4OXQzMGNDUQ?oc=5" target="_blank" rel="noopener">Marlboro maker Altria considering takeover bid for Imperial Brands</a>
+    <p class="card-sum">Marlboro maker Altria considering takeover bid for Imperial Brands&amp;nbsp;&amp;nbsp;The Guardian</p>
+    <div class="card-foot">
+      <span class="co-tag">Marlboro maker Altria considering</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
@@ -607,6 +463,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="IPO" data-text="wall street ends lower ahead of nvidia results, focus turns to anthropic debut nvidia wall street ends lower ahead of nvidia results, focus turns to anthropic debut&amp;nbsp;&amp;nbsp;reuters">
+  <div class="card-side">
+    <div class="lw" title="Nvidia"><img src="https://logo.clearbit.com/anthropic.com" alt="Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DC2626;display:none">N</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">17 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemNySVhGbms1VkxVYXFsTFdtdVh1MjNQQk16Y1ZfNGFHMFhDRWUtZldZRzJzSWxpNlBLWVpTenJnU2FHZndaVUlEclFtQVNvTzJBWTNpM1p0N3dmWjlyMEFKbkowZkpSanhVcEVLUjZfOWxNcW5OZVFuLTNFNF93ZDd4b0wxX1VzNlJPODdqc0xob1ZrR0xuQkJ6bExvNDdQMk5saFVSdkVBZw?oc=5" target="_blank" rel="noopener">Wall Street ends lower ahead of Nvidia results, focus turns to Anthropic debut</a>
+    <p class="card-sum">Wall Street ends lower ahead of Nvidia results, focus turns to Anthropic debut&amp;nbsp;&amp;nbsp;Reuters</p>
+    <div class="card-foot">
+      <span class="co-tag">Nvidia</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="IPO" data-text="anthropic ipo guide: everything you need to know anthropic anthropic ipo guide: everything you need to know&amp;nbsp;&amp;nbsp;cnbc">
+  <div class="card-side">
+    <div class="lw" title="Anthropic"><img src="https://logo.clearbit.com/anthropic.com" alt="Anthropic" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">16 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBLU0lVTlg1SkFpbXFSd2FtWk9CUndzSjNqV0U3TUNMazRUV0hySTJNQTl1WlB5czJXZHF0a3BGZnVzTW1vN1d2U1Zuem9sdjBvRHJDOHIyTXhYQ3hTOWlrdjI2ZmE5LXZyNTFsa3VPNW9lUTlKT1HSAXtBVV95cUxOYUstYWlKeDI0VkVkV1hRZnIyTm5UOGdfV2NMandlaTFpV2NDakFMNDJjR0RYX0pFZEtSY0dmdEJKUjRjN1JmOVFBSy1jazNBeVJ4ZUxzd3VhSHZKT0ZjZngwaHRRaDZpZTlfVGNOS3JrRkU0bEZfYW45ZFE?oc=5" target="_blank" rel="noopener">Anthropic IPO guide: Everything you need to know</a>
+    <p class="card-sum">Anthropic IPO guide: Everything you need to know&amp;nbsp;&amp;nbsp;CNBC</p>
+    <div class="card-foot">
+      <span class="co-tag">Anthropic</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="IPO" data-text="upcoming ipos 2026/2027: calendar &amp; new listings upcoming upcoming ipos 2026/2027: calendar &amp; new listings&amp;nbsp;&amp;nbsp;crypto.com">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#059669" title="Upcoming">U</div></div>
@@ -643,6 +535,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="M&amp;A" data-text="wendy’s rejects buyout bid, girds itself for hostile takeover campaign wendy wendy’s rejects buyout bid, girds itself for hostile takeover campaign&amp;nbsp;&amp;nbsp;jamaica gleaner">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#DB2777" title="Wendy">W</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">06 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYzB1VVJvV3hQSHMzSEh3Nm0yMGNiU2ZzZnhkQm9zSUkzWmwyb2hPQnNtNUM2bjR0TWFOX18zUE5OM1dNeTFXYlRzamZKNXFieXJNdjJQcm9RcTlxNWljOG1NZjB5b2xMM0htLVhiTVJYYXgtRVkya0dBVHVCNGZOblFSMmpFVHRiYWg5aU9pVlFhMjlZWFdhSUFmbHAwdnZ2b18zblE2bmtDMVhjNU5TalBPbzZ6Zk94?oc=5" target="_blank" rel="noopener">Wendy’s rejects buyout bid, girds itself for hostile takeover campaign</a>
+    <p class="card-sum">Wendy’s rejects buyout bid, girds itself for hostile takeover campaign&amp;nbsp;&amp;nbsp;Jamaica Gleaner</p>
+    <div class="card-foot">
+      <span class="co-tag">Wendy</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Earnings" data-text="s&amp;p 500 ends down; apple dips ahead of quarterly report apple s&amp;p 500 ends down; apple dips ahead of quarterly report&amp;nbsp;&amp;nbsp;reuters">
+  <div class="card-side">
+    <div class="lw" title="Apple"><img src="https://logo.clearbit.com/apple.com" alt="Apple" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#059669;display:none">A</div></div>
+    <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
+      <span class="card-date">02 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnVDQzd0LTF3Vi1BMnJDLWpGaHNIMlJVTDNnVmplMzZnVjRxRTZUUTRsQkVvZ21EN3lXMzA4ZDJnOTQwc01ld2tqT1pGZVN6VmpuVWpzLVVMUU1qcDdnRFdEQUZoM0l6Ym9NYnhfWDctWkZnSC1fLUk0RGxtUmd3WU9zLXdhcTdGTkJvcUxaazZKZEliVjl3bVBfZldDajJMOXZtVkx0NVI4YWlwMkVFbXpMR0ZGQW9wOWxEcTM3QThSdk1fb2c?oc=5" target="_blank" rel="noopener">S&amp;P 500 ends down; Apple dips ahead of quarterly report</a>
+    <p class="card-sum">S&amp;P 500 ends down; Apple dips ahead of quarterly report&amp;nbsp;&amp;nbsp;Reuters</p>
+    <div class="card-foot">
+      <span class="co-tag">Apple</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Earnings" data-text="wall st week ahead midterm us elections, earnings, jobs data loom for ai-wary stock market wall st wall st week ahead midterm us elections, earnings, jobs data loom for ai-wary stock market&amp;nbsp;&amp;nbsp;reuters">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DB2777" title="Wall St">WS</div></div>
@@ -657,42 +585,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Wall St Week Ahead Midterm US elections, earnings, jobs data loom for AI-wary stock market&amp;nbsp;&amp;nbsp;Reuters</p>
     <div class="card-foot">
       <span class="co-tag">Wall St</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Earnings" data-text="wall street ends lower as alphabet revenue miss revives ai capex jitters wall street ends lower as alphabet wall street ends lower as alphabet revenue miss revives ai capex jitters&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw" title="Wall Street ends lower as Alphabet"><img src="https://logo.clearbit.com/abc.xyz" alt="Wall Street ends lower as Alphabet" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DB2777;display:none">WS</div></div>
-    <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
-      <span class="card-date">29 Oct 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxObTRZdktaNHNaUkc2SG45TFV3V3hKRlMwdWdFTEhyUVFSRnBodWFIM0gxSHh5NWZDVkp3WnJOX3RTZGFtUDVIN3ZPQnB6NlNOQ01OOXhTRnNhNjkyajZ2ejhEZkRBS1IxMkxjVWJmY3FYa3lqcHUxajVqRXpWdS1UWjdxZFZYTW8tUjBtN2NZTGlLSWFiRlpjTDNKaVlVbHRiLVRCcA?oc=5" target="_blank" rel="noopener">Wall Street ends lower as Alphabet revenue miss revives AI capex jitters</a>
-    <p class="card-sum">Wall Street ends lower as Alphabet revenue miss revives AI capex jitters&amp;nbsp;&amp;nbsp;Reuters</p>
-    <div class="card-foot">
-      <span class="co-tag">Wall Street ends lower as Alphabet</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="IPO" data-text="anthropic files s-1 with the sec for proposed initial public offering anthropic anthropic files s-1 with the sec for proposed initial public offering&amp;nbsp;&amp;nbsp;anthropic">
-  <div class="card-side">
-    <div class="lw" title="Anthropic"><img src="https://logo.clearbit.com/anthropic.com" alt="Anthropic" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
-    <span class="act-dot" style="background:#059669" title="IPO"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
-      <span class="card-date">26 Oct 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnZUdLN3hwaXFFbndLU0FTMC1INVZzenp4cl92WXJqM3VDWTZUSXN2S1NTdzBjeTBDaUZmRHFud1M1azhBX3pmcFAxR3Nzdw?oc=5" target="_blank" rel="noopener">Anthropic files S-1 with the SEC for proposed initial public offering</a>
-    <p class="card-sum">Anthropic files S-1 with the SEC for proposed initial public offering&amp;nbsp;&amp;nbsp;Anthropic</p>
-    <div class="card-foot">
-      <span class="co-tag">Anthropic</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
@@ -733,45 +625,9 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="Earnings" data-text="ciena&#x27;s next earnings report on september 3 could send the stock soaring. here&#x27;s why. ciena&#x27;s next ciena&#x27;s next earnings report on september 3 could send the stock soaring. here&#x27;s why.&amp;nbsp;&amp;nbsp;the motley fool">
+<div class="card" data-activity="Company News" data-text="hospitality dealmakers pursued ‘bigger, higher-conviction’ m&amp;a in h1 2026 hospitality m&amp;a hospitality dealmakers pursued ‘bigger, higher-conviction’ m&amp;a in h1 2026&amp;nbsp;&amp;nbsp;hotel dive">
   <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Ciena&#x27;s Next">CN</div></div>
-    <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
-      <span class="card-date">01 Sep 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWFqQ2FtZ2dTT3NFWTZSa1BoUW9oQmlYcHFVeUpNMF9tcTcydHVOLU56dkFESWlDWnAwY3lJTFBSNEF0UnVnMVNBdVdySWlhQ3QxblUwQThMd2ZKekx1QUNYSlMyQWJFRFJreGNvajN3bmpqWWRrdEx0UG5XMUlmLWNTdlVhOHZKSlNvRlhYY2xINGQ3MjQ0MmhRM29BS3pYZThOTG1rcUdtOS1LdGQ4ODZzZDNrZ1FEZkUzMFVGUXF6QQ?oc=5" target="_blank" rel="noopener">Ciena&#x27;s Next Earnings Report on September 3 Could Send the Stock Soaring. Here&#x27;s Why.</a>
-    <p class="card-sum">Ciena&#x27;s Next Earnings Report on September 3 Could Send the Stock Soaring. Here&#x27;s Why.&amp;nbsp;&amp;nbsp;The Motley Fool</p>
-    <div class="card-foot">
-      <span class="co-tag">Ciena&#x27;s Next</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="wall st week ahead jobs report, broadcom results pose next hurdles for stock market rally wall st wall st week ahead jobs report, broadcom results pose next hurdles for stock market rally&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="Wall St">WS</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">30 Aug 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTjVfaWU5QkF5T0paRm0xSHdteDJHZjB1YTVMcmNZcjVWNHQzcWV2Rm1FaVd3RFN5OHFndERRRUljQ2dYMjhJQXdER21XMEJjQThvN0JONTRJNlpNUEt2V2xCWGtFdmJQcVMydi1MSEtDd1lsQVR4Q2ZYZDlldFI0VE5odDc3LVU1NDB5SlRQVlh3NWg4Tjl1Y2J0blJxczFyVUNmYlZ2b0hCZ1o1SzdiMFdEUHRfWlBWUTlCLVRtN3g?oc=5" target="_blank" rel="noopener">Wall St Week Ahead Jobs report, Broadcom results pose next hurdles for stock market rally</a>
-    <p class="card-sum">Wall St Week Ahead Jobs report, Broadcom results pose next hurdles for stock market rally&amp;nbsp;&amp;nbsp;Reuters</p>
-    <div class="card-foot">
-      <span class="co-tag">Wall St</span>
-      <span class="src-tag" style="color:#1D4ED8">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="s&amp;p 500 ends higher as coreweave results fuel ai optimism s&amp;p coreweave s&amp;p 500 ends higher as coreweave results fuel ai optimism&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="S&amp;P CoreWeave">SC</div></div>
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Hospitality M&amp;A">HM</div></div>
     <span class="act-dot" style="background:#64748B" title="Company News"></span>
   </div>
   <div class="card-body">
@@ -779,10 +635,28 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
       <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
       <span class="card-date">12 Aug 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPYklxZWxQWEI4bU5nVHpWUVJkQWo4YmQ5ZWpfTXNWWHBjNlE0d09NNEdtbWMtQldtbndIMzNBU1Z3TldjNEF5YUoxMHJSdHlXak50XzBMYlh4dHh2OWxVckViSjVxYUFCVlBvcnQ4Vk9vLVF0MWhGR3BidXQzOGItYUVjbnNYSk1pdS1XeTZqUGtaVTZzcDRkR1N1V0xkN0o5STBZ?oc=5" target="_blank" rel="noopener">S&amp;P 500 ends higher as CoreWeave results fuel AI optimism</a>
-    <p class="card-sum">S&amp;P 500 ends higher as CoreWeave results fuel AI optimism&amp;nbsp;&amp;nbsp;Reuters</p>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNME5CYmxMS05Ca29hTmRfcENYSjZkbDV1NnhpdUlTWUxrUmlZd1YtUTBRcmo2TnBzcjJzdmYzUWpiVGZnWElFeTg3b3JDYkxuV3NZak9QRkQzZ0J4TC1acjNPWWN5WkdUMDlnQWljb2J6UXR3Y2otaVA4SlVhelhldGI3ZjVnbmhuMFhHbQ?oc=5" target="_blank" rel="noopener">Hospitality dealmakers pursued ‘bigger, higher-conviction’ M&amp;A in H1 2026</a>
+    <p class="card-sum">Hospitality dealmakers pursued ‘bigger, higher-conviction’ M&amp;A in H1 2026&amp;nbsp;&amp;nbsp;Hotel Dive</p>
     <div class="card-foot">
-      <span class="co-tag">S&amp;P CoreWeave</span>
+      <span class="co-tag">Hospitality M&amp;A</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="hanwha defense usa bids up to $1.2b for austal usa amid shipbuilder loss hanwha defense hanwha defense usa bids up to $1.2b for austal usa amid shipbuilder loss&amp;nbsp;&amp;nbsp;naval news">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Hanwha Defense">HD</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">11 Aug 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPT29zTFpKaUgxUEZBRm9temUtOE93S0pveTUwWkx6aHVzMm9NYkpUU2ZoN0ZWUEJqYmhrOXVWakhfZzNyUEpCVEs2N0ZiSWdZMUlqekl0YXpRNXZ3RWVudEU1a2RKYnI5S3E2NWxVeS1FN3FxTWxrTklKZ2dXR2x4Q0xNOWdsRkI4dXVOZzZmdnN1WnhuUEhiNA?oc=5" target="_blank" rel="noopener">Hanwha Defense USA Bids up to $1.2B for Austal USA Amid Shipbuilder Loss</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$1.2B</div><p class="card-sum">Hanwha Defense USA Bids up to $1.2B for Austal USA Amid Shipbuilder Loss&amp;nbsp;&amp;nbsp;Naval News</p>
+    <div class="card-foot">
+      <span class="co-tag">Hanwha Defense</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
@@ -859,6 +733,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="M&amp;A" data-text="easyjet agrees to surprise takeover bid as rival us firm swoops in easyjet agrees to surprise easyjet agrees to surprise takeover bid as rival us firm swoops in&amp;nbsp;&amp;nbsp;bbc">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#D97706" title="EasyJet agrees to surprise">E</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">10 Jul 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RRDBIWGU3eTlYeVZuaUl0bDR2b1lMZlRscEYwQWliWXdrTGVkT21XSlZvbjRFOWRDVFgyNDl1NGljNnpPcVNCUUR5QmUxdUdhYnB1bUNZbnBBUQ?oc=5" target="_blank" rel="noopener">EasyJet agrees to surprise takeover bid as rival US firm swoops in</a>
+    <p class="card-sum">EasyJet agrees to surprise takeover bid as rival US firm swoops in&amp;nbsp;&amp;nbsp;BBC</p>
+    <div class="card-foot">
+      <span class="co-tag">EasyJet agrees to surprise</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Company News" data-text="sk hynix lists adrs on nasdaq, elevating global status at the heart of capital markets sk lists sk hynix lists adrs on nasdaq, elevating global status at the heart of capital markets&amp;nbsp;&amp;nbsp;sk hynix">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#0891B2" title="SK Lists">SL</div></div>
@@ -891,6 +783,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Higher bar for corporate profit growth poses challenge for US stock market rally&amp;nbsp;&amp;nbsp;Reuters</p>
     <div class="card-foot">
       <span class="co-tag">Higher bar for corporate</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="easyjet shares surge as £5.5bn us buyout bid reaches final stages easyjet us easyjet shares surge as £5.5bn us buyout bid reaches final stages&amp;nbsp;&amp;nbsp;the independent">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#0891B2" title="EasyJet US">EU</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">06 Jul 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOREFGMDk4TkVhYWxuNTNGbXBJbU9KS1ZuVEllRnRxcFlVRXRZVVV5R3RFa1Q4NU9haHl2ZVJHSzhkV3pJVHppLXNYZ2t2Wldad0p2X2pwbF9GRXllVDRTd1RQcHducXg0WjM3dlZma2ZsbUtGSWJfUld1UkUyZVV5MTVJXzBRc2VHMHVtMkRDTEY5YVI4U2ExamEyVQ?oc=5" target="_blank" rel="noopener">EasyJet shares surge as £5.5bn US buyout bid reaches final stages</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>£5.5bn</div><p class="card-sum">EasyJet shares surge as £5.5bn US buyout bid reaches final stages&amp;nbsp;&amp;nbsp;The Independent</p>
+    <div class="card-foot">
+      <span class="co-tag">EasyJet US</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="spirit airlines acquisition bid submitted by mooney international, company says spirit airlines spirit airlines acquisition bid submitted by mooney international, company says&amp;nbsp;&amp;nbsp;cbs news">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#059669" title="Spirit Airlines">SA</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">14 Jun 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPM3MxRFVvbzZvX0dwSWtFeTNxeGtqLW1MeTRjTnNfdTBLUkxhR09NLS1PMmNyS3NvZEg3WHBWazlZUzk4eVE3NnUtVXBWZFRYTkRZd2psaUItY2s5Qk1xbk1zcWlLUUU5R2ZSZGhsTXN5RE5jQXh5NkpjNkEzX3NOT0szMTJIQTd1b01aaUlYRzU1bDdvYmhPelRjSEwwRTVEenZXUlFhZWs2c2xRdDBEZW5Ybkk?oc=5" target="_blank" rel="noopener">Spirit Airlines acquisition bid submitted by Mooney International, company says</a>
+    <p class="card-sum">Spirit Airlines acquisition bid submitted by Mooney International, company says&amp;nbsp;&amp;nbsp;CBS News</p>
+    <div class="card-foot">
+      <span class="co-tag">Spirit Airlines</span>
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
@@ -967,6 +895,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="M&amp;A" data-text="shares of ebay take off on a $56 billion buyout bid from gamestop&#x27;s ryan cohen shares gamestop shares of ebay take off on a $56 billion buyout bid from gamestop&#x27;s ryan cohen&amp;nbsp;&amp;nbsp;nbc news">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Shares GameStop">SG</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">04 May 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2psV3NDeDFuZlJpdmFHWEpTWmYyNWdrOFNYRzh6UlZlUTUxZFZnZ3BQZ3RyalJOdS0xcGY0WjJUQjFoLS1FUmU2SGRnM0NYaE1HMzVySGZDRUZMY3lYckpENC1EMzVhSW5kSlV5bjNHY005RWlERGNPSmRmY0dCejQweGgtSVVxOEpLNDRuVHF3SENnRFdaWjJSc3Itbm5McE9YdkdwejF2X3A0bHNnbVVSNFFrV0ZX?oc=5" target="_blank" rel="noopener">Shares of eBay take off on a $56 billion buyout bid from GameStop&#x27;s Ryan Cohen</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$56 billion</div><p class="card-sum">Shares of eBay take off on a $56 billion buyout bid from GameStop&#x27;s Ryan Cohen&amp;nbsp;&amp;nbsp;NBC News</p>
+    <div class="card-foot">
+      <span class="co-tag">Shares GameStop</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="gamestop targets ebay with unsolicited $56bn acquisition offer gamestop gamestop targets ebay with unsolicited $56bn acquisition offer&amp;nbsp;&amp;nbsp;al jazeera">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="GameStop">G</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">04 May 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQeW1uRk5Fb3k2Vy04VDdNSFYxcGtGVkl6Q251VWxfVFJwS0tRUjVJQmItQklHdC1XSzkyV0tZZ1JPTnhFLWdpaTlLaDEzcjRsMDlPVXlFLTFlOUgzYzB2dEJMRG1wTUlxN0UtZlprSlRRYm5RVFMzNTFMdHVOZWhCSzRXTzNfcnl1MkhWQ05Oal9uMDNTNTdTVG5PdjN2T2ZvUVkxcGl1VdIBrAFBVV95cUxNNFVyZjExU1Q4aWplVU0xR1NPb3ZMSGJxSzRDX3RvSnpyS05JQ1FSNng5VTdiMTVjY2l0RkVoN1pLcjBkbGR4WXRuVTdGdDNsUmFhVXZsVUswbkhzYTJPN0F5WUwyNFJzV05QVXlpUVViV0dBTXJDV2Z1WEd5cmtDRnEtXzRpd0VQWEVZcU5ZV0wyNmtHX216YWE1Z0QxUVFMbFZuZ0xxUnR0Qkl4?oc=5" target="_blank" rel="noopener">GameStop targets eBay with unsolicited $56bn acquisition offer</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$56bn</div><p class="card-sum">GameStop targets eBay with unsolicited $56bn acquisition offer&amp;nbsp;&amp;nbsp;Al Jazeera</p>
+    <div class="card-foot">
+      <span class="co-tag">GameStop</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Earnings" data-text="big tech earnings test record stock market rally as ai spending takes center stage big tech big tech earnings test record stock market rally as ai spending takes center stage&amp;nbsp;&amp;nbsp;nbc news">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#9333EA" title="Big Tech">BT</div></div>
@@ -984,17 +948,215 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
       <span class="src-tag" style="color:#1D4ED8">Google News</span>
     </div>
   </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="consumer advocates could derail blackstone’s utility acquisition consumer advocates consumer advocates could derail blackstone’s utility acquisition&amp;nbsp;&amp;nbsp;the american prospect">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Consumer Advocates">CA</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">19 Feb 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVJJaUNuQ3BJYmZwRVhwNzdyV0F1b01NMzFYdXZDMVpBb2p0c2pNQW9ZQXNrOUhjTUI5a3lfeERobUpRX09jVmxvM1I0dVNYRzA2WDFNUXBKcDJMbUtDeU1rbU91b0ttMURXNVY5LW1EUUlLMlU1NjRkUW9Jc3ZYS0tRMXZCdUVqTkp3aXo2d0pLOG5lQk85VFFWTWxnZW03QllqeTR0TEJsdmxKclA1ZUQ3OWtDM3c?oc=5" target="_blank" rel="noopener">Consumer Advocates Could Derail Blackstone’s Utility Acquisition</a>
+    <p class="card-sum">Consumer Advocates Could Derail Blackstone’s Utility Acquisition&amp;nbsp;&amp;nbsp;The American Prospect</p>
+    <div class="card-foot">
+      <span class="co-tag">Consumer Advocates</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="IPO" data-text="what asia’s market initiatives and nasdaq’s new rules mean for asian companies eyeing u.s. listings in 2026 what asia what asia’s market initiatives and nasdaq’s new rules mean for asian companies eyeing u.s. listings in 2026&amp;nbsp;&amp;nbsp;loeb &amp; loeb llp">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#059669" title="What Asia">WA</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">02 Feb 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUo3OEpKb3oxa2dBYlVTYThDWnJhX2RrS3NidGs5V0VxS2UxcjNfU3drY1lsN29GNTFKRnJoblNSQnRYQWN2VE9WUE9TSHFKbXgxWGt0LVZNX3hnQS13QmpPUm1ZNnp1a0ktTERCbFVzTnJ5RGsyZEJ4bXY3cVJsY1NBWE9IQ2pWR2Y0UWxTR25jWUgtYXYwOVVpd2pIZjhCRDRpX0FaWVVmdzN4MEhneEFHcldhY1NoRWdlZWtTLUIyRkJFWVpZbDAtSF9SR3JBOW1zSHdob0c2X2tKU3k0VTRB?oc=5" target="_blank" rel="noopener">What Asia’s Market Initiatives and Nasdaq’s New Rules Mean for Asian Companies Eyeing U.S. Listings in 2026</a>
+    <p class="card-sum">What Asia’s Market Initiatives and Nasdaq’s New Rules Mean for Asian Companies Eyeing U.S. Listings in 2026&amp;nbsp;&amp;nbsp;Loeb &amp; Loeb LLP</p>
+    <div class="card-foot">
+      <span class="co-tag">What Asia</span>
+      <span class="src-tag" style="color:#1D4ED8">Google News</span>
+    </div>
+  </div>
 </div></div>
   <div class="empty-filter" id="empty-us" style="display:none">No articles match this filter.</div>
 </div><div id="panel-gb" class="panel" style="display:none">
   <div class="panel-hdr" style="--mc:#B91C1C">
     <div class="panel-hdr-left">
       <span class="panel-flag">🇬🇧</span>
-      <div><div class="panel-name">Great Britain</div><div class="panel-count">60 articles today</div></div>
+      <div><div class="panel-name">Great Britain</div><div class="panel-count">59 articles today</div></div>
     </div>
-    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','gb')">All <span>60</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','gb')">Company News <span>26</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','gb')">M&amp;A <span>23</span></button><button class="flt" data-act="Regulatory" onclick="flt(this,'Regulatory','gb')">Regulatory <span>1</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','gb')">IPO <span>9</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','gb')">Earnings <span>1</span></button></div>
+    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','gb')">All <span>59</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','gb')">Company News <span>29</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','gb')">M&amp;A <span>20</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','gb')">IPO <span>9</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','gb')">Earnings <span>1</span></button></div>
   </div>
-  <div class="grid" id="grid-gb"><div class="card" data-activity="Company News" data-text="palace warning over andrew bankers&#x27; north korea links palace andrew the palace relayed information about ex-prince andrew&#x27;s business associates to a foreign government.">
+  <div class="grid" id="grid-gb"><div class="card" data-activity="Company News" data-text="will the nvidia scandal help rival chip makers? nvidia with nvidia&#x27;s ceo caught in a scandal, can rival chip makers take a bite from its market share?">
+  <div class="card-side">
+    <div class="lw" title="Nvidia"><img src="https://logo.clearbit.com/nvidia.com" alt="Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DC2626;display:none">N</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">15 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Will the Nvidia scandal help rival chip makers?</a>
+    <p class="card-sum">With Nvidia&#x27;s CEO caught in a scandal, can rival chip makers take a bite from its market share?</p>
+    <div class="card-foot">
+      <span class="co-tag">Nvidia</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="billionaire warren buffett leaves millions for longtime employees billionaire warren the legendary philanthropist&#x27;s wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Billionaire Warren">BW</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Billionaire Warren Buffett leaves millions for longtime employees</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$100m</div><p class="card-sum">The legendary philanthropist&#x27;s wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.</p>
+    <div class="card-foot">
+      <span class="co-tag">Billionaire Warren</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="investment firm aj bell latest to be hit by suspected cyber-attack investment aj the firm says it has &quot;identified a security incident&quot; and is contacting affected customers.">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="Investment AJ">IA</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Investment firm AJ Bell latest to be hit by suspected cyber-attack</a>
+    <p class="card-sum">The firm says it has &quot;identified a security incident&quot; and is contacting affected customers.</p>
+    <div class="card-foot">
+      <span class="co-tag">Investment AJ</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="trade wars, real wars and the economics of the g20 trade g20 from trade wars to actual wars and the risks posed by ai, the bbc&#x27;s faisal islam unpacks the big issues on the table at the g20 summit.">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Trade G20">TG</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Trade wars, real wars and the economics of the G20</a>
+    <p class="card-sum">From trade wars to actual wars and the risks posed by AI, the BBC&#x27;s Faisal Islam unpacks the big issues on the table at the G20 summit.</p>
+    <div class="card-foot">
+      <span class="co-tag">Trade G20</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="meta resolves outage after instagram, facebook and whatsapp go down meta a meta spokesperson says it resolved the issues &quot;as quickly as possible&quot; and apologised to users.">
+  <div class="card-side">
+    <div class="lw" title="Meta"><img src="https://logo.clearbit.com/facebook.com" alt="Meta" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DB2777;display:none">M</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Meta resolves outage after Instagram, Facebook and WhatsApp go down</a>
+    <p class="card-sum">A Meta spokesperson says it resolved the issues &quot;as quickly as possible&quot; and apologised to users.</p>
+    <div class="card-foot">
+      <span class="co-tag">Meta</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="bp agrees $3.6bn deal to exit north sea after 60 years bp the move is likely to trigger fresh debate about britain&#x27;s energy strategy and the future of its oil and gas industry.">
+  <div class="card-side">
+    <div class="lw" title="Bp"><img src="https://logo.clearbit.com/bp.com" alt="Bp" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#059669;display:none">B</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">BP agrees $3.6bn deal to exit North Sea after 60 years</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$3.6bn</div><p class="card-sum">The move is likely to trigger fresh debate about Britain&#x27;s energy strategy and the future of its oil and gas industry.</p>
+    <div class="card-foot">
+      <span class="co-tag">Bp</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="anthropic boss says &#x27;we don&#x27;t know how&#x27; ai models work anthropic &quot;it&#x27;s a little bit more like growing a plant than it is like designing a bridge,&quot; amodei told the bbc&#x27;s us news partner cbs.">
+  <div class="card-side">
+    <div class="lw" title="Anthropic"><img src="https://logo.clearbit.com/anthropic.com" alt="Anthropic" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Anthropic boss says &#x27;we don&#x27;t know how&#x27; AI models work</a>
+    <p class="card-sum">&quot;It&#x27;s a little bit more like growing a plant than it is like designing a bridge,&quot; Amodei told the BBC&#x27;s US news partner CBS.</p>
+    <div class="card-foot">
+      <span class="co-tag">Anthropic</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="should i ask my family to pay towards christmas dinner? should christmas sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#0891B2" title="Should Christmas">SC</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">14 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Should I ask my family to pay towards Christmas dinner?</a>
+    <p class="card-sum">Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.</p>
+    <div class="card-foot">
+      <span class="co-tag">Should Christmas</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="should india&#x27;s bank customers be worried about their money? should india global attacks are fuelling customer fears, even as lenders strengthen safeguards.">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#D97706" title="Should India">SI</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">13 Dec 2026</span>
+    </div>
+    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Should India&#x27;s bank customers be worried about their money?</a>
+    <p class="card-sum">Global attacks are fuelling customer fears, even as lenders strengthen safeguards.</p>
+    <div class="card-foot">
+      <span class="co-tag">Should India</span>
+      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="palace warning over andrew bankers&#x27; north korea links palace andrew the palace relayed information about ex-prince andrew&#x27;s business associates to a foreign government.">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DB2777" title="Palace Andrew">PA</div></div>
     <span class="act-dot" style="background:#64748B" title="Company News"></span>
@@ -1048,114 +1210,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="a £22 pigeon cap reveals how britain&#x27;s museums are changing britain museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Britain">B</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">13 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">A £22 pigeon cap reveals how Britain&#x27;s museums are changing</a>
-    <p class="card-sum">Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.</p>
-    <div class="card-foot">
-      <span class="co-tag">Britain</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="ryanair and jet2 hit by data breach on 575,000 passengers ryanair jet2 ryanair said the data breach was on about 500,000 passengers while jet2 said 75,000 customers had their &quot;limited personal data&quot; impacted">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DC2626" title="Ryanair Jet2">RJ</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">12 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ryanair and Jet2 hit by data breach on 575,000 passengers</a>
-    <p class="card-sum">Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their &quot;limited personal data&quot; impacted</p>
-    <div class="card-foot">
-      <span class="co-tag">Ryanair Jet2</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="lego owner set to take over uk theme park giant lego uk lego parent company kirkbi is set to acquire the 52.5% of merlin shares it does not already own.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="Lego UK">LU</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">12 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Lego owner set to take over UK theme park giant</a>
-    <p class="card-sum">Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.</p>
-    <div class="card-foot">
-      <span class="co-tag">Lego UK</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="jensen huang was unsure if he had security clearance. how is that possible? jensen huang the nvidia boss&#x27;s testimony to us lawmakers has raised more questions over his approach to national security issues.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="Jensen Huang">JH</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Jensen Huang was unsure if he had security clearance. How is that possible?</a>
-    <p class="card-sum">The Nvidia boss&#x27;s testimony to US lawmakers has raised more questions over his approach to national security issues.</p>
-    <div class="card-foot">
-      <span class="co-tag">Jensen Huang</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="oil price falls to lowest since august on us-iran war peace hopes oil august benchmark oil prices fall after events in us and israel prompt hopes of an easing to hostilities in the middle east.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#0891B2" title="Oil August">OA</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Oil price falls to lowest since August on US-Iran war peace hopes</a>
-    <p class="card-sum">Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.</p>
-    <div class="card-foot">
-      <span class="co-tag">Oil August</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Regulatory" data-text="drivers charged up to 12p more per litre for petrol in &#x27;blackspots&#x27; drivers the competition regulator said garages charged more in areas where there were fewer retailers competing.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="Drivers">D</div></div>
-    <span class="act-dot" style="background:#DC2626" title="Regulatory"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#DC26261a;color:#DC2626;border-color:#DC262644">⚖️ Regulatory</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Drivers charged up to 12p more per litre for petrol in &#x27;blackspots&#x27;</a>
-    <p class="card-sum">The competition regulator said garages charged more in areas where there were fewer retailers competing.</p>
-    <div class="card-foot">
-      <span class="co-tag">Drivers</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="M&amp;A" data-text="altria, japan tobacco plan joint takeover bid for uk&#x27;s imperial brands, nikkei asia reports altria japan altria, japan tobacco plan joint takeover bid for uk&#x27;s imperial brands, nikkei asia reports&amp;nbsp;&amp;nbsp;reuters">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DB2777" title="Altria Japan">AJ</div></div>
@@ -1171,60 +1225,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <div class="card-foot">
       <span class="co-tag">Altria Japan</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="huang testimony angers us lawmakers despite vow to overhaul nvidia&#x27;s chip sales nvidia huang&#x27;s remarks to us lawmakers come just days after he admitted that the firm&#x27;s ai chips were smuggled into china, fuelling concerns over national security.">
-  <div class="card-side">
-    <div class="lw" title="Nvidia"><img src="https://logo.clearbit.com/nvidia.com" alt="Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DC2626;display:none">N</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Huang testimony angers US lawmakers despite vow to overhaul Nvidia&#x27;s chip sales</a>
-    <p class="card-sum">Huang&#x27;s remarks to US lawmakers come just days after he admitted that the firm&#x27;s AI chips were smuggled into China, fuelling concerns over national security.</p>
-    <div class="card-foot">
-      <span class="co-tag">Nvidia</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="uk economy stalls in october but overall growth robust uk october the economy failed to grow in october, which was weaker than analysts had expected.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="UK October">UO</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">UK economy stalls in October but overall growth robust</a>
-    <p class="card-sum">The economy failed to grow in October, which was weaker than analysts had expected.</p>
-    <div class="card-foot">
-      <span class="co-tag">UK October</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="from christmas parties to leaving dos: should you always go to work socials? from christmas whether it&#x27;s an informal drink or meal, or an organised work social or christmas party, spending time with your colleagues outside of work can divide opinion.">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="From Christmas">FC</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">11 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">From Christmas parties to leaving dos: Should you always go to work socials?</a>
-    <p class="card-sum">Whether it&#x27;s an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.</p>
-    <div class="card-foot">
-      <span class="co-tag">From Christmas</span>
-      <span class="src-tag" style="color:#B91C1C">BBC Business</span>
     </div>
   </div>
 </div>
@@ -1246,24 +1246,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="market movers blog: us futures down ahead of likely fed hike market movers market movers blog: us futures down ahead of likely fed hike&amp;nbsp;&amp;nbsp;investment week">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="Market Movers">MM</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">09 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5" target="_blank" rel="noopener">Market Movers blog: US futures down ahead of likely Fed hike</a>
-    <p class="card-sum">Market Movers blog: US futures down ahead of likely Fed hike&amp;nbsp;&amp;nbsp;Investment Week</p>
-    <div class="card-foot">
-      <span class="co-tag">Market Movers</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="M&amp;A" data-text="fears for ftse 100 as tobacco giant draws us bid fears ftse fears for ftse 100 as tobacco giant draws us bid&amp;nbsp;&amp;nbsp;the telegraph">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DC2626" title="Fears FTSE">FF</div></div>
@@ -1278,6 +1260,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Fears for FTSE 100 as tobacco giant draws US bid&amp;nbsp;&amp;nbsp;The Telegraph</p>
     <div class="card-foot">
       <span class="co-tag">Fears FTSE</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="marlboro man eyes uk tobacco giant and rizla-maker imperial brands marlboro uk marlboro man eyes uk tobacco giant and rizla-maker imperial brands&amp;nbsp;&amp;nbsp;this is money">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Marlboro UK">MU</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">26 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNGFmbnF5b3JrN00wRTBreHhGczNhRnRsMms5anctelZqbG1tSmpkYTNIUFJDM3ZPUVVPV21veGRQb2MtVTc1ZW1KQW1hbElvcWZtZXJiemk0ZVNaQV9jbUw0eDROWUtjZ0ZWakxFbVNfdHprdmk2d2hMUWhQeGxRbVNtV1pXNDdGX2hHejVNTGdfS1J6SnFMbHRuX3FVSEFEWU5nMGJWc25LQ3R0UTFfWGZoUHAwSTlZelM3b1JKZTJYM3RnWnJYVUlvY29rU1N5YmxhSDI4bTl6X0xLUTBWR0c5VEZnUQ?oc=5" target="_blank" rel="noopener">Marlboro man eyes UK tobacco giant and Rizla-maker Imperial Brands</a>
+    <p class="card-sum">Marlboro man eyes UK tobacco giant and Rizla-maker Imperial Brands&amp;nbsp;&amp;nbsp;This is Money</p>
+    <div class="card-foot">
+      <span class="co-tag">Marlboro UK</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1314,6 +1314,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Catering giant Compass Group to shift main stock market listing to US in further blow to UK&amp;nbsp;&amp;nbsp;BBC</p>
     <div class="card-foot">
       <span class="co-tag">Catering Compass</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="asda eyes takeover of discount chain amid supermarket merger talks asda eyes asda eyes takeover of discount chain amid supermarket merger talks&amp;nbsp;&amp;nbsp;retail gazette">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#DB2777" title="Asda eyes">A</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">19 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQYV9TaDZ3ckUxazBEQmp2T2Y3N2NBeTFuQTFkM3BaSjdSYzFPTzNDd0x4Wk5WRk00ZTYxVWtsSS1HQVJiY0xHOFkyOHJZdklPSUxtdG5Pc1g2U3JqUWZBR09UMDRPY0YxOENhVElTajlfM3JLUGJIc3pFT0tydTliTFFIWFduTnllRU9PZkJTMmlXbUx2N054NjdtUGN6OE1sWTlBQklwMG9KZlZHcVZzbTl3?oc=5" target="_blank" rel="noopener">Asda eyes takeover of discount chain amid supermarket merger talks</a>
+    <p class="card-sum">Asda eyes takeover of discount chain amid supermarket merger talks&amp;nbsp;&amp;nbsp;Retail Gazette</p>
+    <div class="card-foot">
+      <span class="co-tag">Asda eyes</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1408,6 +1426,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="Company News" data-text="alfa financial software holdings plc (alfa) equity price and quote alfa financial alfa financial software holdings plc (alfa) equity price and quote&amp;nbsp;&amp;nbsp;london stock exchange">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="ALFA FINANCIAL">AF</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">23 Oct 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQT1c3cmRtbUk2NmJMbTN1dDJDUWNDbFdUSVhkNEpibDEyUjF2cmRuQzNpTmYzQ3FldnVOTWp2WEFCS0d0SHF3azZxTUt1WVg2RjN2YnlTOWVoTElPLVpla0p3c1N2dE1LS0ctdEpHUE4tdjk2cjBvNUUxVWVDdXRIdFl1VlBqRkxXZ3NVR0RDRTVyb3ZGRXFjLQ?oc=5" target="_blank" rel="noopener">ALFA FINANCIAL SOFTWARE HOLDINGS PLC (ALFA) Equity Price and Quote</a>
+    <p class="card-sum">ALFA FINANCIAL SOFTWARE HOLDINGS PLC (ALFA) Equity Price and Quote&amp;nbsp;&amp;nbsp;London Stock Exchange</p>
+    <div class="card-foot">
+      <span class="co-tag">ALFA FINANCIAL</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Company News" data-text="ftse 100 index performance ftse index ftse 100 index performance&amp;nbsp;&amp;nbsp;london stock exchange">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#059669" title="FTSE Index">FI</div></div>
@@ -1440,24 +1476,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Market News and Announcements&amp;nbsp;&amp;nbsp;London Stock Exchange</p>
     <div class="card-foot">
       <span class="co-tag">Market News</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="uk’s ftse 100 falls as banks, miners drag; barclays slides on job cuts barclays uk’s ftse 100 falls as banks, miners drag; barclays slides on job cuts&amp;nbsp;&amp;nbsp;yahoo finance">
-  <div class="card-side">
-    <div class="lw" title="Barclays"><img src="https://logo.clearbit.com/barclays.com" alt="Barclays" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#7C3AED;display:none">B</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">22 Oct 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxPT0ZzRjh0TUJpQlA2VWllM1NjdVhhUmhnYXVVUUxwaEplaGdxVkJYMnVXbXBnMTdOdnRNMGZfRTFxZ18wSWZlODlsS291R016ZXJjYzFaRmtOTDIyVjVyRFR6SmJGRmRCNTIzcHlrRlh6VEs4d2dqU1RTVU5rWlZmUks4d3F5dm9QWDhkNEpMWjJtcXpQ?oc=5" target="_blank" rel="noopener">UK’s FTSE 100 falls as banks, miners drag; Barclays slides on job cuts</a>
-    <p class="card-sum">UK’s FTSE 100 falls as banks, miners drag; Barclays slides on job cuts&amp;nbsp;&amp;nbsp;Yahoo Finance</p>
-    <div class="card-foot">
-      <span class="co-tag">Barclays</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1512,24 +1530,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Bargain Britain lures foreign buyers as hostile takeovers surge&amp;nbsp;&amp;nbsp;CNBC</p>
     <div class="card-foot">
       <span class="co-tag">Bargain Britain</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="vesuvius becomes latest british firm to confirm takeover bid from foreign rival vesuvius british vesuvius becomes latest british firm to confirm takeover bid from foreign rival&amp;nbsp;&amp;nbsp;this is money">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#DB2777" title="Vesuvius British">VB</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">29 Sep 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNG1OR3EyV3BTSFpWcXFNLVkydGM0U0tPNXlxZTVJelNGNS1UTG54UkJhNkFJYmFxcWcxWXVnM0gtcnBvUVhDMjNqQWR4SXJWdmJLV2hsdmJEZEk0aldNY0tGbmJuQ0I2NU5Eald6d3B0VmNMcUFWZ0NvV0tydjdTajJxSEpzdkhwUUVNTDdXT0twbzR0aTdoR0xONzFsNkI5Mi1OUHZMQ2gwdk40RmtnS1VEb0ttX0NsakdaZC03eEpEZHU5cFFXVQ?oc=5" target="_blank" rel="noopener">Vesuvius becomes latest British firm to confirm takeover bid from foreign rival</a>
-    <p class="card-sum">Vesuvius becomes latest British firm to confirm takeover bid from foreign rival&amp;nbsp;&amp;nbsp;This is Money</p>
-    <div class="card-foot">
-      <span class="co-tag">Vesuvius British</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1714,24 +1714,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="Company News" data-text="ftse 100 reshuffle: which stocks will make the cut? ftse reshuffle ftse 100 reshuffle: which stocks will make the cut?&amp;nbsp;&amp;nbsp;morningstar">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="FTSE Reshuffle">FR</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">26 Aug 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOT0hsQUdPWkpRZzI4Y0ZNcmpVNnRvN3plU0Z0LXNMTFNlNlRmdllXTGV1Z3NuTFlxTkxCN205OHJEZ1UwV1pQY19DTTNwMnF5OHR3Y3RvMlFtaXZfV1hzUFlyNEtVMWpQMFRtb0w5SGQxenM5Z2lLcjFLa1FkbkhVSGlpclRpSkVmVHphSUwzR3BSUHM?oc=5" target="_blank" rel="noopener">FTSE 100 Reshuffle: Which Stocks Will Make the Cut?</a>
-    <p class="card-sum">FTSE 100 Reshuffle: Which Stocks Will Make the Cut?&amp;nbsp;&amp;nbsp;Morningstar</p>
-    <div class="card-foot">
-      <span class="co-tag">FTSE Reshuffle</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="Earnings" data-text="these uk stocks are undervalued after earnings these uk these uk stocks are undervalued after earnings&amp;nbsp;&amp;nbsp;morningstar">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#7C3AED" title="These UK">TU</div></div>
@@ -1746,6 +1728,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">These UK Stocks Are Undervalued After Earnings&amp;nbsp;&amp;nbsp;Morningstar</p>
     <div class="card-foot">
       <span class="co-tag">These UK</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="rolls-royce share price hits record high: is the ftse 100 stock still a buy? rolls royce rolls-royce share price hits record high: is the ftse 100 stock still a buy?&amp;nbsp;&amp;nbsp;morningstar">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#9333EA" title="Rolls Royce">RR</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">11 Aug 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitAFBVV95cUxNVUdlWTJLY1dOYXdEa3NjY0dmSTNIaGhlQi15Zm54MFR6N2E0blZzb01ZTENWVnRQbUZOZ0hKN2tiMnd0Z1FoeHQ2SkREU040OXZVSmlCcVZhVEZweGRSdDh3RGVqYzZ6NzdBWGZ5WS12SDQ1d1VaWTVxRXFlMDBIYkZnSTJPcG5ody1oTDRkejdEY1l6Skh1NDFrVUVNWnZHdUl4clQtZFFBZHVWck1yZXhHMWo?oc=5" target="_blank" rel="noopener">Rolls-Royce Share Price Hits Record High: Is the FTSE 100 Stock Still a Buy?</a>
+    <p class="card-sum">Rolls-Royce Share Price Hits Record High: Is the FTSE 100 Stock Still a Buy?&amp;nbsp;&amp;nbsp;Morningstar</p>
+    <div class="card-foot">
+      <span class="co-tag">Rolls Royce</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="IPO" data-text="uk companies shirk ipos while delistings mount uk companies shirk uk companies shirk ipos while delistings mount&amp;nbsp;&amp;nbsp;morningstar">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#1D4ED8" title="UK Companies Shirk">UC</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">11 Aug 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUQ4UVlLYlkwQmd2azY3Z1VSTk5aOGI5TkpKSEVUVWZvSEJKTWVESVJOQXM3N0otOVE1aUpmdzd2Ny02NXozenBpSTZud3I0bHU5QUZkZTQtTU1DamhWdi0wV3MxS3RjZmNzYmNCNV9DNEtpSFdYQ2JsbkNEeFJPUV9fTmZxdFVoZG0xcEhrdHd3Ymha?oc=5" target="_blank" rel="noopener">UK Companies Shirk IPOs While Delistings Mount</a>
+    <p class="card-sum">UK Companies Shirk IPOs While Delistings Mount&amp;nbsp;&amp;nbsp;Morningstar</p>
+    <div class="card-foot">
+      <span class="co-tag">UK Companies Shirk</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1818,6 +1836,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">London Stock Exchange’s AI fears look overblown&amp;nbsp;&amp;nbsp;Investors&#x27; Chronicle</p>
     <div class="card-foot">
       <span class="co-tag">London Stock</span>
+      <span class="src-tag" style="color:#B91C1C">Google News</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="ftse 100 hits record high despite ai sell-off ftse ai ftse 100 hits record high despite ai sell-off&amp;nbsp;&amp;nbsp;the guardian">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#D97706" title="FTSE AI">FA</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">29 Jul 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT19wUU5MT0U2cVZKa1dBS2ExMElVU3V1QXFiQVpqZTMtV1JSYmZzWl83SmlzVXhpd0xQcWp3QnRGNVlQd01qUlF5R0FxYjd3dlZVNDRBa3dDS2NuNm9fb281Uk10dy1ZbTltbm45WGxQRHdrWjNWNHZ2Ty1VazdMallQMnRaM2dMVXhpM2NPQTI3R2ZXOGF2blFoMncyQU5tbjY3Yk1oZUo?oc=5" target="_blank" rel="noopener">FTSE 100 hits record high despite AI sell-off</a>
+    <p class="card-sum">FTSE 100 hits record high despite AI sell-off&amp;nbsp;&amp;nbsp;The Guardian</p>
+    <div class="card-foot">
+      <span class="co-tag">FTSE AI</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -1912,24 +1948,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="IPO" data-text="uk market exodus: companies that moved away from london listing in recent years uk market uk market exodus: companies that moved away from london listing in recent years&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#D97706" title="UK Market">UM</div></div>
-    <span class="act-dot" style="background:#059669" title="IPO"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
-      <span class="card-date">17 Jun 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmF3andTc0h2Y2JrS0VwV3RHSFVXVlhkRnhYZ0NuYVRyMU1lbVlEMUNCRHlYVS0yVW9zeTR4a1pRd01RXzIxdjBTc3hNNGdwLXQteC1CWktHcFRoMmI2dmYyRWVqVlV5X3U2d1FwTXdNRVZSUlhrVWNGWDhaR3lKUTBYU1ZIZWJhLVhuRkxndW4tdEU0NDZmQzRuMFdZRnB4TXhVbGt4YTVkeWppQ3lrazhTYWo4ZEhDMHg2SVhONXE?oc=5" target="_blank" rel="noopener">UK Market Exodus: Companies that moved away from London listing in recent years</a>
-    <p class="card-sum">UK Market Exodus: Companies that moved away from London listing in recent years&amp;nbsp;&amp;nbsp;Reuters</p>
-    <div class="card-foot">
-      <span class="co-tag">UK Market</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="Company News" data-text="letter to the london stock exchange group and ftse russell re: spacex letter london letter to the london stock exchange group and ftse russell re: spacex&amp;nbsp;&amp;nbsp;nyc.gov">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#059669" title="Letter London">LL</div></div>
@@ -1984,24 +2002,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="intact–hiscox deal talk adds to wave of foreign bids for uk names: report intact hiscox intact–hiscox deal talk adds to wave of foreign bids for uk names: report&amp;nbsp;&amp;nbsp;insurance business">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="Intact Hiscox">IH</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">18 May 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHV6NkM5Vmh4UGdUVWVveTNLbV9uQTNIZW9ZcFFSSlQ0M29DRHctTkpPbHJyQzZCUGMtc2xVc0lGZUdCQm11SkFhUTVGa2plX3JhQ05mRTA4ZWZDMXo2Zk1RZTg2eWYzR3g5dUpZY0ZJZnF0RkdCYmV2XzBkZHNsbkxIczJJMVctdjJuMmttUXNpMVlXaWtqYy1kdkRQMWVTZFhUbVp5NGIxYnVMSTJTWkIwLWdVQUNnNzBpS0pnaExIcVdJQmdOLVBPWXhKem5samJRV1FwMHRGRjR3OVJaSUdUMA?oc=5" target="_blank" rel="noopener">Intact–Hiscox deal talk adds to wave of foreign bids for UK names: Report</a>
-    <p class="card-sum">Intact–Hiscox deal talk adds to wave of foreign bids for UK names: Report&amp;nbsp;&amp;nbsp;Insurance Business</p>
-    <div class="card-foot">
-      <span class="co-tag">Intact Hiscox</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="IPO" data-text="anthropic ipo explained for uk investors anthropic anthropic ipo explained for uk investors&amp;nbsp;&amp;nbsp;cmc markets">
   <div class="card-side">
     <div class="lw" title="Anthropic"><img src="https://logo.clearbit.com/anthropic.com" alt="Anthropic" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
@@ -2016,24 +2016,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Anthropic IPO explained for UK investors&amp;nbsp;&amp;nbsp;CMC Markets</p>
     <div class="card-foot">
       <span class="co-tag">Anthropic</span>
-      <span class="src-tag" style="color:#B91C1C">Google News</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="saudi player’s takeover bid deadline for uk oil &amp; gas firm gets prolonged saudi uk saudi player’s takeover bid deadline for uk oil &amp; gas firm gets prolonged&amp;nbsp;&amp;nbsp;offshore energy">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="Saudi UK">SU</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">08 Apr 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxOZjA0NGFjX0c5RE5VeGtXTmhGMldfcW5PVTMzVk02S3dna0F4SS14YUhydG5SZXhjVllZbU5XTGZVa2Ztd0QzWHY3Zk5ELTlMeWprb3hhdDJ6MDlBWndGM2FKNnlGWV90V3drcC1kdHhuelpSdTQwOThUT0pnY0pLejc0cEJYYzBQRTcxbXYxRE9LbW1xZVVzbDNQNXNDSkxLLU9kODNlWnlCbXRDNUVpM1J4VQ?oc=5" target="_blank" rel="noopener">Saudi player’s takeover bid deadline for UK oil &amp; gas firm gets prolonged</a>
-    <p class="card-sum">Saudi player’s takeover bid deadline for UK oil &amp; gas firm gets prolonged&amp;nbsp;&amp;nbsp;Offshore Energy</p>
-    <div class="card-foot">
-      <span class="co-tag">Saudi UK</span>
       <span class="src-tag" style="color:#B91C1C">Google News</span>
     </div>
   </div>
@@ -2079,29 +2061,11 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
   <div class="panel-hdr" style="--mc:#B45309">
     <div class="panel-hdr-left">
       <span class="panel-flag">🇨🇳</span>
-      <div><div class="panel-name">China</div><div class="panel-count">70 articles today</div></div>
+      <div><div class="panel-name">China</div><div class="panel-count">71 articles today</div></div>
     </div>
-    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','cn')">All <span>70</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','cn')">M&amp;A <span>33</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','cn')">IPO <span>14</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','cn')">Company News <span>15</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','cn')">Earnings <span>7</span></button><button class="flt" data-act="Regulatory" onclick="flt(this,'Regulatory','cn')">Regulatory <span>1</span></button></div>
+    <div class="flt-bar"><button class="flt on" data-act="all" onclick="flt(this,'all','cn')">All <span>71</span></button><button class="flt" data-act="M&amp;A" onclick="flt(this,'M&amp;A','cn')">M&amp;A <span>32</span></button><button class="flt" data-act="IPO" onclick="flt(this,'IPO','cn')">IPO <span>15</span></button><button class="flt" data-act="Company News" onclick="flt(this,'Company News','cn')">Company News <span>17</span></button><button class="flt" data-act="Earnings" onclick="flt(this,'Earnings','cn')">Earnings <span>6</span></button><button class="flt" data-act="Regulatory" onclick="flt(this,'Regulatory','cn')">Regulatory <span>1</span></button></div>
   </div>
-  <div class="grid" id="grid-cn"><div class="card" data-activity="M&amp;A" data-text="nvidia’s mellanox acquisition came with a secret pledge to china involving israeli technology nvidia nvidia’s mellanox acquisition came with a secret pledge to china involving israeli technology&amp;nbsp;&amp;nbsp;ctech">
-  <div class="card-side">
-    <div class="lw" title="Nvidia"><img src="https://logo.clearbit.com/nvidia.com" alt="Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DC2626;display:none">N</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">07 Dec 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUEJhVHVMb1ZUbnJES1lQeUJHWGdqYnEzTno3Y2RtOFktTjBDZG5qQU5TV2JaOXRjQWpXN1VncHNtOFBCWkZYTVNQLUE5R21BZUFQa243TUkwbTQ2ZjFoR1JuR0NrUWs?oc=5" target="_blank" rel="noopener">Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology</a>
-    <p class="card-sum">Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology&amp;nbsp;&amp;nbsp;CTech</p>
-    <div class="card-foot">
-      <span class="co-tag">Nvidia</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="evening digest: tesla-spacex merger gets called off, nvidia china deal under scrutiny nvidia evening digest: tesla-spacex merger gets called off, nvidia china deal under scrutiny&amp;nbsp;&amp;nbsp;tradingview">
+  <div class="grid" id="grid-cn"><div class="card" data-activity="M&amp;A" data-text="evening digest: tesla-spacex merger gets called off, nvidia china deal under scrutiny nvidia evening digest: tesla-spacex merger gets called off, nvidia china deal under scrutiny&amp;nbsp;&amp;nbsp;tradingview">
   <div class="card-side">
     <div class="lw" title="Nvidia"><img src="https://logo.clearbit.com/nvidia.com" alt="Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#DC2626;display:none">N</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
@@ -2263,6 +2227,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="IPO" data-text="tech shares slump ahead of nvidia earnings, anthropic ipo tech shares slump ahead of nvidia tech shares slump ahead of nvidia earnings, anthropic ipo&amp;nbsp;&amp;nbsp;yahoo finance singapore">
+  <div class="card-side">
+    <div class="lw" title="Tech shares slump ahead of Nvidia"><img src="https://logo.clearbit.com/anthropic.com" alt="Tech shares slump ahead of Nvidia" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#9333EA;display:none">TN</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">16 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNcktFZ0VFMFh0UmNxQW9lbDVvdzNoRlBxeXI5bDhVdkRvN2g2ZDI3V1l0T0JXNllPM3ZGQl9TaF9kV2xIZ3lqMEZJMUNYaU5GNDBSaXdYWlNkTm1wQjVpUVhIaTg2ckhsRmRTdG5yaG9MMnhad1J6Rzl2eWVQeWFRX1lEYW9EY3gzUm9oUA?oc=5" target="_blank" rel="noopener">Tech shares slump ahead of Nvidia earnings, Anthropic IPO</a>
+    <p class="card-sum">Tech shares slump ahead of Nvidia earnings, Anthropic IPO&amp;nbsp;&amp;nbsp;Yahoo Finance Singapore</p>
+    <div class="card-foot">
+      <span class="co-tag">Tech shares slump ahead of Nvidia</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Company News" data-text="昌九生化稀土梦碎上演“跳楼秀”_金融频道 company 昌九生化稀土梦碎上演“跳楼秀”_金融频道&amp;nbsp;&amp;nbsp;新华网">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DB2777" title="Company">C</div></div>
@@ -2299,6 +2281,42 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="Company News" data-text="china blocks $5.4 billion softbank robot deal, flexing control over ai tech china blocks china blocks $5.4 billion softbank robot deal, flexing control over ai tech&amp;nbsp;&amp;nbsp;wsj">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="China Blocks">CB</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">05 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNWU1MYTRpWmVYU2dfWXBkTjR3U3ZERnVWUGtMVkttTjFPT3JPUE43NUdIRE1KcHVzcEpRNHpDaHdHOXEzbHQxcEJEVkNYNGRnY2lhV0ctZFRvb19adzJLcENWLXlINk1DRkNSUl9LQWlrVlRDaFVhb3dSVWF6c1l3Y3NGd3dQdFR5Z2ZLQWlvMFNhV1dtQVIyNVF2SFQycm9iS1Y4dQ?oc=5" target="_blank" rel="noopener">China Blocks $5.4 Billion SoftBank Robot Deal, Flexing Control Over AI Tech</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$5.4 Billion</div><p class="card-sum">China Blocks $5.4 Billion SoftBank Robot Deal, Flexing Control Over AI Tech&amp;nbsp;&amp;nbsp;WSJ</p>
+    <div class="card-foot">
+      <span class="co-tag">China Blocks</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="M&amp;A" data-text="china blocks softbank’s $5.4 billion robotics takeover, impeding foreign deals china blocks china blocks softbank’s $5.4 billion robotics takeover, impeding foreign deals&amp;nbsp;&amp;nbsp;the new york times">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#7C3AED" title="China Blocks">CB</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">05 Nov 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmlCanlYdUl5YWZwSTdBM1V2NXJnUFlVTnlPNzRPT0ZqZlVHMHNtZmY0dmdKMEJLMlh4SUU5bER3UFp0ampfcUdIS28tMk1mMkZXZDBHLTl0Y1hCNWhlcm1XSi1yUV9MSVlXdjF2Y0RCOERoTDZJZ2dUUTRNMnVpeXNMZlM?oc=5" target="_blank" rel="noopener">China Blocks SoftBank’s $5.4 Billion Robotics Takeover, Impeding Foreign Deals</a>
+    <div class="deal-tag"><span class="deal-icon">$</span>$5.4 Billion</div><p class="card-sum">China Blocks SoftBank’s $5.4 Billion Robotics Takeover, Impeding Foreign Deals&amp;nbsp;&amp;nbsp;The New York Times</p>
+    <div class="card-foot">
+      <span class="co-tag">China Blocks</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="M&amp;A" data-text="china blocks softbank’s $5.4 billion takeover of abb’s robotics division abb china blocks softbank’s $5.4 billion takeover of abb’s robotics division&amp;nbsp;&amp;nbsp;reuters">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#0891B2" title="ABB">A</div></div>
@@ -2327,7 +2345,7 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
       <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
       <span class="card-date">05 Nov 2026</span>
     </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmxyTWwzdTFyZENPNnBNUWR5OXlfZU9QcjQ1LUcwUGtfdXpXVjM3dzdMakdEdzdjUVRGeFZjSnYyR1Z6Z21MdVJFTG1CM2dRSWc1UmFPZ0RxaDFXcWlkY0tDSGpMVFJuak1ka2xUUGhJTHJmd3hZSHg4aE1WYjVhVnBKRlp6dGFFY2VNWFZCMWZNbkUtX1V1RDdZT1U1RWpQamRqTDdLMDk0YXpOZmJsYW5zMi1jSmZQRm1RVm5YanZDVkJUMnpF?oc=5" target="_blank" rel="noopener">China blocks SoftBank’s US$5.4 billion takeover of ABB’s robotics division</a>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmxyTWwzdTFyZENPNnBNUWR5OXlfZU9QcjQ1LUcwUGtfdXpXVjM3dzdMakdEdzdjUVRGeFZjSnYyR1Z6Z21MdVJFTG1CM2dRSWc1UmFPZ0RxaDFXcWlkY0tDSGpMVFJuak1ka2xUUGhJTHJmd3hZSHg4aE1WYjVhVnBKRlp6dGFFY2VNWFZCMWZNbkUtX1V1RDdZT1U1RWpQamRqTDdLMDk0YXpOZmJsYW5zMi1jSmZQRm1RVm5YanZDVkJUMnpF0gHHAUFVX3lxTFBxeTdxblhYX3hZYVR0UVFrZDJodjdzRGl5STk5RndjZ0dWdmY5dFJfTVVuSE1Qd19TVG92TjRmZnFlVzQ0VGIzeS1wdHhQdTh4dkxTdFdSSkdpX1lQemZINjZpd015OVpUX0F2WEFPOGVGZ001ZnNjUW56bXBfNzVrUldnQkx3RUJPaWxmMmxtcVM3YmM3eE83THIyUTY3Mmo5U1AxM29wa0ZPNmhrangtMVJQV1NaRExWbUFGbklvZTlPSWI5ekU?oc=5" target="_blank" rel="noopener">China blocks SoftBank’s US$5.4 billion takeover of ABB’s robotics division</a>
     <div class="deal-tag"><span class="deal-icon">$</span>US$5.4 billion</div><p class="card-sum">China blocks SoftBank’s US$5.4 billion takeover of ABB’s robotics division&amp;nbsp;&amp;nbsp;South China Morning Post</p>
     <div class="card-foot">
       <span class="co-tag">ABB</span>
@@ -2335,7 +2353,7 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="china blocks softbank acquisition of abb robot unit, ft says china blocks softbank china blocks softbank acquisition of abb robot unit, ft says&amp;nbsp;&amp;nbsp;bloomberg">
+<div class="card" data-activity="M&amp;A" data-text="china blocks softbank acquisition of abb robot unit, ft says china blocks softbank china blocks softbank acquisition of abb robot unit, ft says&amp;nbsp;&amp;nbsp;bloomberg.com">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#7C3AED" title="China Blocks SoftBank">CB</div></div>
     <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
@@ -2346,7 +2364,7 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
       <span class="card-date">05 Nov 2026</span>
     </div>
     <a class="card-title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOWl80SWsybGZKU2I4aDRBUnp5cjJYVlhLTmhrYzhGcXNzRk0tMVFsQ2Q3dmRJcUdRXzZQeDY4M3B6dE9CQ0E2LWt1d09QNm93S2NyQzROLWRHQnJBS3pIREVuRVloeGdmWnFBaXd5dE4yTFVmZVdJcXN3cWhmSk56NGo3S1JTUTI1X2h0R3FOcmFiQnhPVjFIT0JTYmFyOS1aY1VtOTVzak9BSGtiQ05rdEVTajh6Zw?oc=5" target="_blank" rel="noopener">China Blocks SoftBank Acquisition of ABB Robot Unit, FT Says</a>
-    <p class="card-sum">China Blocks SoftBank Acquisition of ABB Robot Unit, FT Says&amp;nbsp;&amp;nbsp;Bloomberg</p>
+    <p class="card-sum">China Blocks SoftBank Acquisition of ABB Robot Unit, FT Says&amp;nbsp;&amp;nbsp;Bloomberg.com</p>
     <div class="card-foot">
       <span class="co-tag">China Blocks SoftBank</span>
       <span class="src-tag" style="color:#B45309">Google (EN)</span>
@@ -2533,6 +2551,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="M&amp;A" data-text="nvidia closes in on hugging face acquisition nvidia closes in on hugging face nvidia closes in on hugging face acquisition&amp;nbsp;&amp;nbsp;techcrunch">
+  <div class="card-side">
+    <div class="lw" title="Nvidia closes in on Hugging Face"><img src="https://logo.clearbit.com/nvidia.com" alt="Nvidia closes in on Hugging Face" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">NH</div></div>
+    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
+      <span class="card-date">26 Aug 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxObS13R2lEOU1hNUtHaWIzYzRMaVhWeFJzM2JSbWxiSTBQRThxR25Rd01iS0prR2FRd1hkVVFtNEVheTJQSlRUZkRHMl9iZWJfQjAwRFg4clJUcmYwMXBrN0t0Yk5DQXY2bmt5V1owNl9RbmRxUFFtVmJscm5oSGE4YUllNWwwdw?oc=5" target="_blank" rel="noopener">Nvidia closes in on Hugging Face acquisition</a>
+    <p class="card-sum">Nvidia closes in on Hugging Face acquisition&amp;nbsp;&amp;nbsp;TechCrunch</p>
+    <div class="card-foot">
+      <span class="co-tag">Nvidia closes in on Hugging Face</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Earnings" data-text="cxmt, ai hardware firms take helm as china earnings enter peak cxmt ai cxmt, ai hardware firms take helm as china earnings enter peak&amp;nbsp;&amp;nbsp;bloomberg">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#9333EA" title="CXMT AI">CA</div></div>
@@ -2565,24 +2601,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">Alibaba Stock Falls After Earnings. Why AI Is to Blame.&amp;nbsp;&amp;nbsp;Barron&#x27;s</p>
     <div class="card-foot">
       <span class="co-tag">Alibaba Stock Falls After</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Company News" data-text="china’s pop mart warns of looming headwinds, unveils buy-back plan china pop china’s pop mart warns of looming headwinds, unveils buy-back plan&amp;nbsp;&amp;nbsp;south china morning post">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="China Pop">CP</div></div>
-    <span class="act-dot" style="background:#64748B" title="Company News"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
-      <span class="card-date">20 Aug 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPOTlEYmVNZmdXSmdqb1NHdURGYW9EZ0xPRWg1Z0VBQUJRampJcEZ0NGxTZC0yVVpob3p2amtna0N0MnJXT3c5dllTZnF4blM0LWNpdkJUTEU3QjVUTXE1NjNib0hyT1daR0VpLS02d3FrS1FBTW4zd2VMek1hRlJ6eWZDQWFucXBoaXR0dGJqaGJ2eUJGWnU4NUZjVG9rQldnSEFPejk3eXdyRDdienNQZkpvamp0SnVrMnNWQmcwMWhkTUJBQzZxTkFMRkN6TzDSAc8BQVVfeXFMTTBRbnY4WTJ0aGJRZWVHd3Q1T0VZVjFoQW1NX1NWb1A5VDQ0cVpIeDFLa0k5ODZjbzViV21DNk5qdW43d0RSa2pyUGYxYm15M3dLRzhJb29kUTBHTTEzNEdPQTdkbkpxSy1oNzZWdzRwZFlaNWlRZ3EtcnlvU0ZpZS1ZcG1kNksxdmtJMzI5RXFJbkVkN3BJb3NRc1lPdkl3Q0V0WmZMYlJXVzJPUmhoel9uWTdkVXRTeGxEN0t4M3U2Q0FDSlFXcUg1REFfWDg4?oc=5" target="_blank" rel="noopener">China’s Pop Mart warns of looming headwinds, unveils buy-back plan</a>
-    <p class="card-sum">China’s Pop Mart warns of looming headwinds, unveils buy-back plan&amp;nbsp;&amp;nbsp;South China Morning Post</p>
-    <div class="card-foot">
-      <span class="co-tag">China Pop</span>
       <span class="src-tag" style="color:#B45309">Google (EN)</span>
     </div>
   </div>
@@ -2659,24 +2677,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
-<div class="card" data-activity="M&amp;A" data-text="chinese firm behind nigeria&#x27;s $1 billion cement takeover lands another $807 million deal in asia chinese nigeria chinese firm behind nigeria&#x27;s $1 billion cement takeover lands another $807 million deal in asia&amp;nbsp;&amp;nbsp;business insider africa">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="Chinese Nigeria">CN</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">02 Aug 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkVMZFVGSV9tYUNrem1KVEt0a3VhSU8wV05XZDRKTFVQTzl4c3YzdjRaRDVzUVJ6eW1ROXRXZ1pJN2psYU93RkxrdnVaZU8ybVB2Q1lyUWluTWZZVV9hYk5lVFdVYm11SXByUTFkWm5LOWtlRUx4VjZXendNQi13T3hNdzhNd2JNUmQ4NjhsaUM4d1pyeTlKOWZSZFR0NDM3RE5DcFJuNUQtbU5qT2xYWDktMjctRllWVW4xaFpJZkJlWmNGRTZFOEZBS295MWRPSlR1UWh5VTI?oc=5" target="_blank" rel="noopener">Chinese firm behind Nigeria&#x27;s $1 billion cement takeover lands another $807 million deal in Asia</a>
-    <div class="deal-tag"><span class="deal-icon">$</span>$1 billion</div><p class="card-sum">Chinese firm behind Nigeria&#x27;s $1 billion cement takeover lands another $807 million deal in Asia&amp;nbsp;&amp;nbsp;Business Insider Africa</p>
-    <div class="card-foot">
-      <span class="co-tag">Chinese Nigeria</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
-    </div>
-  </div>
-</div>
 <div class="card" data-activity="M&amp;A" data-text="zijin’s $5.5-billion acquisition of allied gold in jeopardy as china drags its feet on deal approval zijin allied zijin’s $5.5-billion acquisition of allied gold in jeopardy as china drags its feet on deal approval&amp;nbsp;&amp;nbsp;the globe and mail">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#DB2777" title="Zijin Allied">ZA</div></div>
@@ -2728,42 +2728,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <div class="card-foot">
       <span class="co-tag">Company</span>
       <span class="src-tag" style="color:#B45309">Google (CN)</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="IPO" data-text="china resources new energy shares triple on debut after asia’s biggest ipo of 2026 china resources china resources new energy shares triple on debut after asia’s biggest ipo of 2026&amp;nbsp;&amp;nbsp;the business times">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#9333EA" title="China Resources">CR</div></div>
-    <span class="act-dot" style="background:#059669" title="IPO"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
-      <span class="card-date">02 Jul 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzVYWnVpWTJUcEZfYmd2a1RGdDJJOWxXUEhXbE1GcFZaVmZVbkJvWUtySS1OeUh5WlNCQlpyT2RZRG1DbkZLa0txQ0hRSC1wMDhUcmQ2alJCbnRBRVE2ZjVCeUtRSlA5M2dVS0FpNjJ3TzBYcUpuR0dsc3lKaUo2c0xhU1JkanZyS2VxTWlqRVZFYld3aVRBckI5YXRDVDRrNXNzbnVrOFRIRG1Dc1VWelZLcVVrVFQtUy13VWdnaDFDMERYa0l6VFdnN19zMnBJU3ZGQ1d2X0FpVW9pSXc?oc=5" target="_blank" rel="noopener">China Resources New Energy shares triple on debut after Asia’s biggest IPO of 2026</a>
-    <p class="card-sum">China Resources New Energy shares triple on debut after Asia’s biggest IPO of 2026&amp;nbsp;&amp;nbsp;The Business Times</p>
-    <div class="card-foot">
-      <span class="co-tag">China Resources</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="Earnings" data-text="nike flags prolonged turnaround as china slump, weak outlook eclipse quarterly beat nike china nike flags prolonged turnaround as china slump, weak outlook eclipse quarterly beat&amp;nbsp;&amp;nbsp;reuters">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#059669" title="Nike China">NC</div></div>
-    <span class="act-dot" style="background:#0891B2" title="Earnings"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#0891B21a;color:#0891B2;border-color:#0891B244">📊 Earnings</span>
-      <span class="card-date">01 Jul 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOWnNzWkdGLVk5dVdwM0ZUQ3RObWpYSkdGNnhsc1JuMFhWeXBtT1pSS3luR3UxcVNEcTVTM0tCdFRTSHlYQVNZTGFkQXIzeldDUV91djhzbFN1dWZyOWVKOHVrbGFpcy1rRkYxd3dTTzNKMjdTcFN6OFVSVk5iX3ZhU2tULVpzR1RfdVpEcXFkUFZ4ZlFYT01EY1VvNlR3dDBG?oc=5" target="_blank" rel="noopener">Nike flags prolonged turnaround as China slump, weak outlook eclipse quarterly beat</a>
-    <p class="card-sum">Nike flags prolonged turnaround as China slump, weak outlook eclipse quarterly beat&amp;nbsp;&amp;nbsp;Reuters</p>
-    <div class="card-foot">
-      <span class="co-tag">Nike China</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
     </div>
   </div>
 </div>
@@ -2875,6 +2839,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     </div>
   </div>
 </div>
+<div class="card" data-activity="Company News" data-text="glp-1 manufacturer cordenpharma strikes deal for peptide cdmo, lining up new production sites in us and china arm glp-1 manufacturer cordenpharma strikes deal for peptide cdmo, lining up new production sites in us and china&amp;nbsp;&amp;nbsp;fierce pharma">
+  <div class="card-side">
+    <div class="lw" title="Arm"><img src="https://logo.clearbit.com/arm.com" alt="Arm" width="52" height="52" style="border-radius:10px;object-fit:contain;display:block" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="background:#1D4ED8;display:none">A</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">27 May 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNdVFkNTlJc1liYXRPbEFFNEIyNnp5dnN0bmhTMkxHMkZTd2hZbUpiRVlyUGlSSk5rSFMwaU4teGJWek4zT3hZVGJ3UldsMk92MzN4Nk5aTjNMMnRsNHI0cXd4WERZenpHdHJwWkZyNW9IeDFoWVFvMW1MY3JjYklLbko2T2FtUXpoVmZaVDYyWnVWR0NQRG9yTjgyNVNvM3V2ekVDbHh5RklSTnRqYW9GZ2dnU1l4ZWNjNU9ULUdZbV9ja3RFSWxF?oc=5" target="_blank" rel="noopener">GLP-1 manufacturer CordenPharma strikes deal for peptide CDMO, lining up new production sites in US and China</a>
+    <p class="card-sum">GLP-1 manufacturer CordenPharma strikes deal for peptide CDMO, lining up new production sites in US and China&amp;nbsp;&amp;nbsp;Fierce Pharma</p>
+    <div class="card-foot">
+      <span class="co-tag">Arm</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
+    </div>
+  </div>
+</div>
 <div class="card" data-activity="Earnings" data-text="executive digitalization background and enterprise earnings quality: evidence from chinese listed companies executive chinese executive digitalization background and enterprise earnings quality: evidence from chinese listed companies&amp;nbsp;&amp;nbsp;nature">
   <div class="card-side">
     <div class="lw"><div class="avatar" style="background:#7C3AED" title="Executive Chinese">EC</div></div>
@@ -2907,24 +2889,6 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <p class="card-sum">China Strategy: Some Main Beneficiaries of SpaceX Listing&amp;nbsp;&amp;nbsp;Smartkarma</p>
     <div class="card-foot">
       <span class="co-tag">China Strategy</span>
-      <span class="src-tag" style="color:#B45309">Google (EN)</span>
-    </div>
-  </div>
-</div>
-<div class="card" data-activity="M&amp;A" data-text="gt voice: acquisitions by chinese corporate brands signify growing confidence gt voice gt voice: acquisitions by chinese corporate brands signify growing confidence&amp;nbsp;&amp;nbsp;global times">
-  <div class="card-side">
-    <div class="lw"><div class="avatar" style="background:#7C3AED" title="GT Voice">GV</div></div>
-    <span class="act-dot" style="background:#7C3AED" title="M&amp;A"></span>
-  </div>
-  <div class="card-body">
-    <div class="card-meta">
-      <span class="act-badge" style="background:#7C3AED1a;color:#7C3AED;border-color:#7C3AED44">🤝 M&amp;A</span>
-      <span class="card-date">24 May 2026</span>
-    </div>
-    <a class="card-title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZdUE3QWwtZTBMRVBCajVGb2lMdTJxdmowTFlHY2hYWmZTaHJqcFp3VVBPTmJIVDZldjN2aTJ3RGxDakhYY0haZUxjcUFueDdSZkp4dmh1VGIwRFY5ZDh5UnB3?oc=5" target="_blank" rel="noopener">GT Voice: Acquisitions by Chinese corporate brands signify growing confidence</a>
-    <p class="card-sum">GT Voice: Acquisitions by Chinese corporate brands signify growing confidence&amp;nbsp;&amp;nbsp;Global Times</p>
-    <div class="card-foot">
-      <span class="co-tag">GT Voice</span>
       <span class="src-tag" style="color:#B45309">Google (EN)</span>
     </div>
   </div>
@@ -3016,6 +2980,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <div class="card-foot">
       <span class="co-tag">Company</span>
       <span class="src-tag" style="color:#B45309">Google (CN)</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="Company News" data-text="over 700 chinese a-share firms release financial results for 2025, with hard-tech sector posting notable performance over chinese over 700 chinese a-share firms release financial results for 2025, with hard-tech sector posting notable performance&amp;nbsp;&amp;nbsp;global times">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#DC2626" title="Over Chinese">OC</div></div>
+    <span class="act-dot" style="background:#64748B" title="Company News"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#64748B1a;color:#64748B;border-color:#64748B44">📰 Company News</span>
+      <span class="card-date">29 Mar 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE52RFJqaFQxTkRGSERoZnMwQUJlTkhySGp2WHA1dC0xbHhlUm8zYW5MQzhXcHRUcXBiVWh4VWxrbHpFRV9iS0EtSE5yU0JRdkZ2bzFyd2Q1NzZwY1BCMktITGtR?oc=5" target="_blank" rel="noopener">Over 700 Chinese A-share firms release financial results for 2025, with hard-tech sector posting notable performance</a>
+    <p class="card-sum">Over 700 Chinese A-share firms release financial results for 2025, with hard-tech sector posting notable performance&amp;nbsp;&amp;nbsp;Global Times</p>
+    <div class="card-foot">
+      <span class="co-tag">Over Chinese</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
     </div>
   </div>
 </div>
@@ -3160,6 +3142,24 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
     <div class="card-foot">
       <span class="co-tag">Company</span>
       <span class="src-tag" style="color:#B45309">Google (CN)</span>
+    </div>
+  </div>
+</div>
+<div class="card" data-activity="IPO" data-text="chinese tech firms rise in hong kong debut as us-china rivalry heats up chinese hong chinese tech firms rise in hong kong debut as us-china rivalry heats up&amp;nbsp;&amp;nbsp;reuters">
+  <div class="card-side">
+    <div class="lw"><div class="avatar" style="background:#DC2626" title="Chinese Hong">CH</div></div>
+    <span class="act-dot" style="background:#059669" title="IPO"></span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="act-badge" style="background:#0596691a;color:#059669;border-color:#05966944">🚀 IPO</span>
+      <span class="card-date">08 Jan 2026</span>
+    </div>
+    <a class="card-title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVNKOFdWbThGQ19ZZG5ZNl9iTXNYVDIzN2F5YWRpVXdaamFkdXMyR3AtOTNxWGRIZnpRaWhVX2hsalQwV3Fac1BnbFh1aTZpajdPcDF0RWFXanJrNHV0YkFfZWxaV29BRzBXSHVpbnVkbHEtWEowRjFXR0J2ejhjajFSR3ptOHdnSXFoSE13Y1phZ0hLOEVTcURHd2ZMT2JydnlxNGRBSGpaM1RGTjJXLVduUVdzUQ?oc=5" target="_blank" rel="noopener">Chinese tech firms rise in Hong Kong debut as US-China rivalry heats up</a>
+    <p class="card-sum">Chinese tech firms rise in Hong Kong debut as US-China rivalry heats up&amp;nbsp;&amp;nbsp;Reuters</p>
+    <div class="card-foot">
+      <span class="co-tag">Chinese Hong</span>
+      <span class="src-tag" style="color:#B45309">Google (EN)</span>
     </div>
   </div>
 </div>
@@ -3345,7 +3345,7 @@ body{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-
 </div></div>
   <div class="empty-filter" id="empty-cn" style="display:none">No articles match this filter.</div>
 </div></main>
-<div class="footer">M&amp;A Intelligence Reporter &nbsp;·&nbsp; 2026-12-13 &nbsp;·&nbsp; Logos via Clearbit</div>
+<div class="footer">M&amp;A Intelligence Reporter &nbsp;·&nbsp; 2026-12-15 &nbsp;·&nbsp; Logos via Clearbit</div>
 <button id="topbtn" title="Back to top">&#8593;</button>
 <script>
 var _kf=null,_sq='';
